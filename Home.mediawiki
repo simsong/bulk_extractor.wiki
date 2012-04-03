@@ -110,8 +110,7 @@ We have developed four programs for post-processing the '''bulk_extractor''' out
 |}
 
 ==Quick Links==
-* Download Current Source
-* View Contents of Package
+* [https://github.com/simsong/bulk_extractor/downloads Download Current Source]
 * View ChangeLog
 * BEViewer
 ==Demonstrations==
