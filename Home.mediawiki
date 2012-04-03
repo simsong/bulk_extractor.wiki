@@ -77,10 +77,10 @@ Another advantage of ignoring file systems is that '''bulk_extractor''' can be u
 
 For each of the above, two additional files may be created:
 {|
-|*_stopped.txt
+|_stopped.txt
 |'''bulk_extractor''' supports a stop list, or a list of items that do not need to be brought to the user’s attention. However rather than simply suppressing this information, which might cause something critical to be hidden, stopped entries are stored in the stopped files.
 |-
-|*_histogram.txt
+|_histogram.txt
 |'''bulk_extractor''' can also create histograms of features. This is important, as experience has shown that email addresses, domain names, URLs, and other informaiton that appear more frequently on a hard drive or in a cell phone’s memory can be used to rapidly create a pattern of life report.
 |}
 
