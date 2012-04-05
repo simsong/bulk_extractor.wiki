@@ -112,7 +112,7 @@ We have developed four programs for post-processing the '''bulk_extractor''' out
 ==Quick Links==
 * [https://github.com/simsong/bulk_extractor/downloads Download Current Source]
 * View ChangeLog
-* BEViewer
+* [[BEViewer]]
 ==Demonstrations==
 
 We have demonstrations of how '''bulk_extractor''' runs on several disks images from the NPS Realistic Corpus:
