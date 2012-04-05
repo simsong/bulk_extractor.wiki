@@ -8,7 +8,7 @@ Run the .jar file from the command line with more memory than Java provides by d
 
 == Version Information ==
 The Version of '''BEViewer''' currently at [[https://github.com/simsong/bulk_extractor]]
-is V0.2.17_Beta.
+is '''V0.2.17_Beta'''.
 
 === New Capability ===
 * Features have been corrected to no longer show escape codes.
