@@ -1,6 +1,6 @@
 '''Bulk Extractor Viewer''' ('''BEViewer''') is a User Interface for browsing features that have been extracted via the [[Home|bulk_extractor]] feature extraction tool.
 '''BEViewer''' supports browsing multiple images and bookmarking and exporting features.
-'''BEViewer''' also provides a UI for launching [[Home|bulk_extractor]] scans.
+'''BEViewer''' also provides a User Interface for launching [[Home|bulk_extractor]] scans.
 
 == Running BEViewer ==
 Obtain '''BEViewer''' from [[https://github.com/simsong/bulk_extractor]].
@@ -19,4 +19,11 @@ is '''V0.2.17_Beta'''.
 === Still to be done ===
 * Feature formatters are still required for IP, TCP, and JSON feature formats.
 * BEViewer will be able to accept command-line input parameters during invocation.  In particular, input '''-r "bulk_extractor parameters"''' will start a bulk_extractor scan when BEViewer starts.
-* The printing of features still needs work.
+* The printing of Feature content still needs work.
+== Contacts ==
+* Developer: bdallen@nps.edu.
+* Bulk Extractor Users Group: [[http://groups.google.com/group/bulk_extractor-users]].
+== BEViewer has Moved ==
+'''bulk_extractor''' and '''BEViewer''' are now hosted here on github at [[https://github.com/simsong/bulk_extractor/wiki]].  Their old home pages are being discontinued:
+* The old home page for '''bulk_extractor''' at [[http://afflib.org/software/bulk_extractor]] is being discontinued.
+* The old home page for '''BEViewerer''' at [[https://domex.nps.edu/deep/Bulk_Extractor.html]] is being discontinued.
