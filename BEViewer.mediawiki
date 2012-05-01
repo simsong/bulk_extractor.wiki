@@ -3,23 +3,30 @@
 '''BEViewer''' also provides a User Interface for launching [[Home|bulk_extractor]] scans.
 
 == Running BEViewer ==
-Obtain '''BEViewer''' from [[https://github.com/simsong/bulk_extractor]].
+Obtain '''BEViewer''' from [[https://github.com/simsong/bulk_extractor/downloads]].
 Run the .jar file from the command line with more memory than Java provides by default by typing '''java -Xmx1g -jar BEViewer.jar''' from the command line.
 
 == Version Information ==
-The Version of '''BEViewer''' currently at [[https://github.com/simsong/bulk_extractor]]
-is '''V0.2.17_Beta'''.
+A new update of the Windows MSI installer is now available as '''be_installer_64-1.2.0b3.msi'''.  This update provides the following:
+* It contains BEViewer V1.2.1-devel_003.  Please see below for what this entails.
+* It is not fully compatible with bulk_extractor 1.2.0 which is packaged with it.  Specifically, the "Run bulk_extractor" portion of the UI has been updated to take bulk_extractor Version 1.3 commands even though bulk_extractor Version 1.2 is packaged in the .msi.  The result of this is that the Context Stoplist is not accessible and new options (page size and processing range) are not supported.  Because the "Run bulk_extractor" portion of this V1.2.0b3 update is not fully compatible with bulk_extractor, you may choose to continue with the older .msi file.  Otherwise, you may prefer this newer update.
+* Unused code is no longer packaged in the .msi, most notably file libewfcstester.exe.
 
-=== New Capability ===
+=== New Capability in V1.2.1-devel_003 ===
+* Feature formatters have readable output for most feature types.
+* User Interface usability has been improved.  Also, the ESC key now deselects selections.
+* Unused code is no longer packaged in the .msi, most notably file libewfcstester.exe.
+* BEViewer now accepts command-line input parameters during invocation.  In particular, input '''-r''' starts a bulk_extractor scan when BEViewer starts.
+* Printing is now supported for Feature content.
+=== Capability introduced in V0.2.17_Beta ===
 * Features have been corrected to no longer show escape codes.
 * Feature formatters provide readable output for specific feature types: GPS, EXIF.  To be done: IP, TCP, JSON.
 * BEViewer is now compatible with bulk_extractor v1.2 and is expected to be forward-compatible with bulk_extractor v1.3.
 * User Interface usability has been improved.
 * Misc. capability has been added: the ability to scan from a Raw Device on Linux, the ability to print Feature content.
 === Still to be done ===
-* Feature formatters are still required for IP, TCP, and JSON feature formats.
-* BEViewer will be able to accept command-line input parameters during invocation.  In particular, input '''-r "bulk_extractor parameters"''' will start a bulk_extractor scan when BEViewer starts.
-* The printing of Feature content still needs work.
+* Feature formatter outputs for some format types may still be adjusted.
+* The printing of Feature content may still be adjusted.
 == Contacts ==
 * Developer: bdallen@nps.edu.
 * Bulk Extractor Users Group: [[http://groups.google.com/group/bulk_extractor-users]].
