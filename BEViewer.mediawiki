@@ -10,6 +10,9 @@
 ** Download the BEViewer .jar file from [[https://github.com/simsong/bulk_extractor/downloads]].
 ** Run the .jar file from the command line with more memory than Java provides by default by typing '''java -Xmx1g -jar BEViewer.jar''' from the command line.
 
+== Deficiency in BEViewer V1.2.1-devel_003 ==
+The Copy button is failing to copy selected ranges to the System Clipboard in BEViewer V1.2.1-devel_003.  This will be fixed in the next BEViewer update expected on May 25.
+
 == Version Information ==
 A new update of the Windows MSI installer is now available as '''be_installer_64-1.2.0b3.msi'''.  This is a temporary update and will be replaced by '''be_installer_64-1.2.3.msi''' soon, but not before May 7.  This update provides the following:
 * It contains BEViewer V1.2.1-devel_003.  Please see '''New Capability in V1.2.1-devel_003''', below.
