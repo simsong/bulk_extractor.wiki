@@ -10,22 +10,25 @@
 ** Download the BEViewer .jar file from [[https://github.com/simsong/bulk_extractor/downloads]].
 ** Run the .jar file from the command line with more memory than Java provides by default by typing '''java -Xmx1g -jar BEViewer.jar''' from the command line.
 
-== Deficiency in BEViewer V1.2.1-devel_003 ==
-The Copy button is failing to copy selected ranges to the System Clipboard in BEViewer V1.2.1-devel_003.  This will be fixed in the next BEViewer update expected on May 25.
+== Version Information (currently 1.2.1-devel_004) ==
+BEViewer 1.2.1-devel_004 supports bulk_extractor 1.2.0 and newer.
+We do not expect to provide another BEViewer update until bulk_extractor V1.3, expected in July.
+Please see '''Capabilities being introduced in BEViewer''', below, for changes.
+Some "Run bulk_extractor" options are not compatible with bulk_extractor 1.2.0 which is packaged with it.  Please see '''Limitations''', below.  If you do not require the Context Stoplist option, you may prefer this update.  Otherwise, you may choose to continue with 1.2.0.msi and 1.2.1-devel_002.jar.
 
-== Version Information ==
-A new update of the Windows MSI installer is now available as '''be_installer_64-1.2.0b3.msi'''.  This is a temporary update and will be replaced by '''be_installer_64-1.2.3.msi''' soon, but not before May 7.  This update provides the following:
-* It contains BEViewer V1.2.1-devel_003.  Please see '''New Capability in V1.2.1-devel_003''', below.
-* It is not fully compatible with bulk_extractor 1.2.0 which is packaged with it.  Please see '''Limitations''' in '''New Capability in V1.2.1-devel_003''', below.  Because the "Run bulk_extractor" portion of this V1.2.0b3 update is not fully compatible with bulk_extractor, you may choose to continue with the older .msi file.  Otherwise, you may prefer this newer update.
+=== Capabilities being introduced in BEViewer ===
+==== 1.2.1-devel_004 ====
+* The Copy function has been fixed, allowing Feature and Image range selections to be copied to the System Clipboard.
+* The list of scanners is now always visible when starting "Run bulk_extractor" (the list was not being displayed in newer versions of bulk_extractor).
 
-=== New Capability in V1.2.1-devel_003 ===
+==== 1.2.1-devel_003 ====
 * Feature formatters have readable output for most feature types.
 * User Interface usability has been improved.  Also, the ESC key now deselects selections.
 * BEViewer now accepts command-line input parameters during invocation.  In particular, input '''-r''' starts a bulk_extractor scan when BEViewer starts.
 * Printing is now supported for Feature content.
 * Unused libewfcs code is no longer packaged in the .msi file, most notably file '''libewfcstester.exe'''.
 * '''Limitations:''' BEViewer's '''Run bulk_extractor''' UI is designed to run '''bulk_extractor V1.2.3''', not '''bulk_extractor V1.2.0'''.  Because of this, the Context Stoplist option does not work and new options (page size, block size, option name, max wait, processing range, offset, and erase) are not supported.
-=== Capability introduced in V0.2.17_Beta ===
+==== V0.2.17_Beta ====
 * Features have been corrected to no longer show escape codes.
 * Feature formatters provide readable output for specific feature types: GPS, EXIF.  To be done: IP, TCP, JSON.
 * BEViewer is now compatible with bulk_extractor v1.2 and is expected to be forward-compatible with bulk_extractor v1.3.
