@@ -14,5 +14,9 @@ bulk_extractor compiles on Fedora15 to run on Linux and Macintosh and also cross
 ** This isn't worked out well for v1.2.2.  For v1.3 it will consist of obtaining jlibewf, making BEViewer, and then running make in the win_msi/ directory.
 == Where is the documentation? ==
 We expect to have more user and design documentation available for v1.3.  For v1.2.2, please see the doc/ directory of the distribution.  Documentation includes an old BEViewer UM, bulk_extractor paper and slides, and tips on diagnostics.  Please take advantage of the bulk_extractor Users Group.
+== Reporting bugs ==
+Please report bugs so that we can know about them.  In particular:
+* Bug reports for current bulk_extractor development on SVN at trunk (not available on github) are extremely useful.
+* Bug reports for BEViewer-1.2.1-devel_004.jar are extremely useful.
 == How to contribute ==
 bulk_extractor is an open-source project.  Please contribute ideas, scanners, etc. to the bulk_extractor Users Group.
