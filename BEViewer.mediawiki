@@ -2,6 +2,10 @@
 '''BEViewer''' supports browsing multiple images and bookmarking and exporting features.
 '''BEViewer''' also provides a User Interface for launching [[Home|bulk_extractor]] scans.
 
+'''Latest available downloads:'''
+* '''BEViewer-1.3-devel_006.jar''' for Linux and Mac (added '''June 19, 2012''')
+* '''be_installer_64-1.2.0b4.msi''' for Windows (added '''May 25''')
+
 == Running BEViewer ==
 * '''Windows'''
 ** Download and install the be_installer .msi file from [[https://github.com/simsong/bulk_extractor/downloads]].
@@ -10,13 +14,17 @@
 ** Download the BEViewer .jar file from [[https://github.com/simsong/bulk_extractor/downloads]].
 ** Run the .jar file from the command line with more memory than Java provides by default by typing '''java -Xmx1g -jar BEViewer.jar''' from the command line.
 
-== Version Information (currently 1.2.1-devel_004) ==
-BEViewer 1.2.1-devel_004 supports bulk_extractor 1.2.0 and newer.
-We do not expect to provide another BEViewer update until bulk_extractor V1.3, expected in July.
+== Version Information ==
+BEViewer v1.2.1-devel_004 and newer supports bulk_extractor v1.2.0 and newer.
 Please see '''Capabilities being introduced in BEViewer''', below, for changes.
-Some "Run bulk_extractor" options are not compatible with bulk_extractor 1.2.0 which is packaged with it.  Please see '''Limitations''', below.  If you do not require the Context Stoplist option, you may prefer this update.  Otherwise, you may choose to continue with 1.2.0.msi and 1.2.1-devel_002.jar.
+Note that some "Run bulk_extractor" options are not compatible with bulk_extractor 1.2.0 which is packaged with it, please see '''Limitations''', below.  If you do not require the Context Stoplist option, you may prefer this update.  Otherwise, you may choose to continue with 1.2.0.msi and 1.2.1-devel_002.jar.
 
 === Capabilities being introduced in BEViewer ===
+==== 1.3-devel_006 ====
+This update is expected to be fully forward-compatible with bulk_extractor v1.3 expected in July.
+* The "Case" file commands are replaced with "Work Settings" in order to accurately reflect what is going on.
+* Errors involving invalid filenames are managed better.
+
 ==== 1.2.1-devel_004 ====
 * The Copy function has been fixed, allowing Feature and Image range selections to be copied to the System Clipboard.
 * The list of scanners is now always visible when starting "Run bulk_extractor" (the list was not being displayed in newer versions of bulk_extractor).
