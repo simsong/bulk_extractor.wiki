@@ -1,0 +1,17 @@
+== bulk_extractor ==
+Proposed future functionality includes:
+* Provide a "Wall of bulk_extractor" - grid-based multiprocessing.
+* Add more scanners.
+* Allow access to Windows raw-devices, e.g. physicaldrive0.
+* Add classification labels.
+
+For further information, please see file ROADMAP.txt included with the .tar.gz distribution.
+
+== BEViewer ==
+Proposed future functionality includes:
+* Display the file path, if there is one, of selected Features.
+* Display more complete information for selected Features for specific Feature types.
+
+For further information, please see file java_gui/TODO.txt included with the .tar.gz distribution.
+
+
