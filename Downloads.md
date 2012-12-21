@@ -1,3 +1,5 @@
+Here are current bulk_extractor downloads:
+
 # Current downloads (version 1.3.1)
 
 * http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.3.1.tar.gz
