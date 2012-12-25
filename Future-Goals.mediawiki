@@ -1,9 +1,7 @@
 == bulk_extractor ==
 Proposed future functionality includes:
-* Provide a "Wall of bulk_extractor" - grid-based multiprocessing.
 * Add more scanners.
 * Allow access to Windows raw-devices, e.g. physicaldrive0.
-* Add classification labels.
 
 For further information, please see file ROADMAP.txt included with the .tar.gz distribution.
 
