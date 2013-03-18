@@ -4,7 +4,7 @@
 
 '''Latest available downloads:'''
 * '''[http://digitalcorpora.org/downloads/bulk_extractor/executables/BEViewer.jar BEViewer.jar]''' for Linux and Mac (added '''March 6, 2013''')
-* '''[http://digitalcorpora.org/downloads/bulk_extractor/executables/be_installer-1.3.exe be_installer-1.3.exe]''' for Windows (added '''May 25''')
+* '''[http://digitalcorpora.org/downloads/bulk_extractor/executables/be_installer-1.3.exe be_installer-1.3.exe]''' for Windows (added '''March 6, 2013''')
 
 == Running BEViewer ==
 * '''Windows'''
