@@ -8,6 +8,7 @@ Here are current bulk_extractor downloads:
 
 # Tutorials and Documentation
 * http://digitalcorpora.org/downloads/bulk_extractor/doc/2012-08-08-bulk_extractor-tutorial.pdf
+* http://digitalcorpora.org/downloads/bulk_extractor/doc/bulk_extractor.pdf
 * http://digitalcorpora.org/downloads/bulk_extractor/doc/BEViewer-usage-summary.pdf
 
 # Misc
