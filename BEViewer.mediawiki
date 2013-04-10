@@ -5,6 +5,7 @@
 '''Latest available downloads can be found at http://digitalcorpora.org/downloads/bulk_extractor/executables/'''
 * '''[http://digitalcorpora.org/downloads/bulk_extractor/executables/BEViewer.jar BEViewer.jar]''' for Linux and Mac (added '''March 6, 2013''')
 * '''[http://digitalcorpora.org/downloads/bulk_extractor/executables/be_installer-1.3.exe be_installer-1.3.exe]''' for Windows (added '''March 6, 2013''')
+* '''[http://digitalcorpora.org/downloads/bulk_extractor/doc/BEViewer-usage-summary.pdf BEViewer-usage-summary.pdf]''' for a summary on using the BEViewer User Interface (added '''April 5, 2013''')
 
 == Running BEViewer ==
 * '''Windows'''
@@ -13,6 +14,8 @@
 * '''Linux, Macintosh'''
 ** Download the BEViewer .jar file.
 ** Run the .jar file from the command line with more memory than Java provides by default by typing '''java -Xmx1g -jar BEViewer.jar''' from the command line.
+==Quick Links==
+* [[Introducing bulk_extractor]]
 == Contacts ==
 * Developer: bdallen@nps.edu.
 * Bulk Extractor Users Group: [[http://groups.google.com/group/bulk_extractor-users]].
