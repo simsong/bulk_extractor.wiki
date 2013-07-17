@@ -111,12 +111,17 @@ We have developed four programs for post-processing the '''bulk_extractor''' out
 ==Quick Links==
 * [https://github.com/simsong/bulk_extractor/downloads Download Current Source] (Source is available in the .tar.gz download.)
 * View ChangeLog
+* [[Downloads]]
 * [[BEViewer]]
+* [[External Links]]
+* [[FAQ]]
+* [[Licensing]]
 ==Demonstrations==
 Image data is available at [http://digitalcorpora.org].  Suggested images include the following:
 * nps-2009-domexusers
 * nps-2009-domexusers.redacted
 * nps-2009-ubnist1.gen3
 We expect to have demonstrations of how '''bulk_extractor''' runs on several disks images from the NPS Realistic Corpus later this summer.
-
+== Contacts ==
+* Bulk Extractor Users Group: [[http://groups.google.com/group/bulk_extractor-users]].
 __NOTOC__
