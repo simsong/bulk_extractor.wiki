@@ -43,6 +43,9 @@ Another advantage of ignoring file systems is that '''bulk_extractor''' can be u
 |find.txt
 |The results of specific regular expression search requests.
 |-
+|identified_blocks.txt
+|Chunk hash values that match hash values in a hash database that the scan was run against.
+|-
 |ip.txt
 |IP addresses found through IP packet carving.
 |-
