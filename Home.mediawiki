@@ -117,6 +117,8 @@ We have developed four programs for post-processing the '''bulk_extractor''' out
 * [[Downloads]]
 * [[BEViewer]]
 * [[External Links]]
+* [https://github.com/simsong/bulk_extractor/blob/master/doc/reporting_errors.md Reporting bugs]
+* [https://github.com/simsong/be13_api/blob/master/CODING_STANDARDS.txt Coding standards]
 * [[FAQ]]
 * [[Licensing]]
 ==Demonstrations==
