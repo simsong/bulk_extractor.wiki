@@ -112,9 +112,9 @@ We have developed four programs for post-processing the '''bulk_extractor''' out
 |}
 
 ==Quick Links==
-* [https://github.com/simsong/bulk_extractor/downloads Download Current Source] (Source is available in the .tar.gz download.)
 * View ChangeLog
 * [[Downloads]]
+* [https://github.com/simsong/bulk_extractor/downloads Download old source] (Source is available in the .tar.gz download.)
 * [[BEViewer]]
 * [[External Links]]
 * [https://github.com/simsong/bulk_extractor/blob/master/doc/reporting_errors.md Reporting bugs]
