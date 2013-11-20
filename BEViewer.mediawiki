@@ -3,7 +3,7 @@
 '''BEViewer''' also provides a User Interface for launching [[Home|bulk_extractor]] scans.
 
 == Downloads ==
-'''BEViewer''' is shipped with '''[[Home|bulk_extractor]]'''.
+'''BEViewer''' is packaged with '''[[Home|bulk_extractor]]'''.
 Please see the [[Downloads]] page for downloading and running '''bulk_extractor''' and '''BEViewer'''.
 == Contacts ==
 * Developer: bdallen@nps.edu.
