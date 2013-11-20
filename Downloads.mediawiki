@@ -4,7 +4,7 @@ Please find current bulk_extractor downloads [http://digitalcorpora.org/download
 * Stoplist file (.zip)
 * Tutorials and Documentation (.pdf)
 * pthreads source under misc/
-===Quick Start:===
+==Quick Start==
 * '''Windows users:'''
 ** Download and install the Windows installer .exe file.
 ** Run '''Bulk Extractor Viewer''' by selecting it in the Start menu.
