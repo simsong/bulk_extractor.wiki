@@ -1,0 +1,94 @@
+'''bulk_extractor''' is available for Windows, Linux, and Mac platforms.
+
+=== Windows Users ===
+# Download the latest '''bulk_extractor''' Windows installer from [http://digitalcorpora.org/downloads/bulk_extractor here].
+# Install '''bulk_extractor''' by running the downloaded installer.
+
+=== Fedora/CentOS/Mac Users ===
+Install the build environment, then download, build, and install the latest version of '''bulk_extractor'''  using a command window:
+
+=== Fedora Users ===
+First, please install the build environment by typing:
+ sudo yum update
+ sudo yum groupinstall development-tools
+ sudo yum install flex zlib-devel
+ sudo yum install libxml2-devel openssl-devel tre-devel boost-devel
+ sudo yum install gcc-c++
+
+Next, download, build and install '''bulk_extractor'''.
+Please download and unzip the latest .tar.gz bulk_extractor distribution tarball available
+[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example type:
+ wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.0.tar.gz
+ tar -xvf bulk_extractor-1.5.0.tar.gz
+
+To install globally using sudo, please type:
+ cd bulk_extractor-1.5.0
+ make
+ sudo make install
+To install in your local space without sudo, please type:
+ cd bulk_extractor-1.5.0
+ ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ make
+ make install
+For more details, please see the bulk_extractor README file.
+
+=== CentOS Users ===
+Install the build environment:
+ sudo yum update
+ sudo yum groupinstall development tools
+ sudo yum install flex zlib-devel
+ sudo yum install libxml2-devel openssl-devel tre-devel
+
+'''bulk_extractor''' requires Boost v1.53 or newer.  CentOS 6.5 does not currently have a package for Boost v1.53+,
+so please build the latest Boost manually. To sufficiently install Boost, <tt>bzip2-devel</tt> is required.
+Install <tt>bzip2-devel</tt>:
+ sudo yum install bzip2-devel
+Install Boost:
+ mkdir $HOME/local
+ mkdir $HOME/local/src
+ cd $HOME/local/src
+ wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.bz2
+ tar xvzf boost_1_55_0.tar.bz2
+ cd boost_1_55_0
+ ./bootstrap.sh --prefix=$HOME/local
+ ./b2 link=static install
+
+Now build and install '''bulk_extractor'''.
+Please download and unzip the latest .tar.gz bulk_extractor distribution tarball available
+[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example type:
+ wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.0.tar.gz
+ tar -xvf bulk_extractor-1.5.0.tar.gz
+
+To install globally using sudo, please type:
+ cd bulk_extractor-1.5.0
+ ./configure --with-boost=$HOME/local
+ make
+ sudo make install
+To install in your local space without sudo, please type:
+ cd bulk_extractor-1.4.1
+ ./configure --with-boost=$HOME/local --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ make
+ make install
+For more details, please see the bulk_extractor README file.
+
+=== Mac Users ===
+The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts.
+
+=== Developers ===
+The '''bulk_extractor''' source code is available on GitHub.
+First, please install the git source code management system:
+ sudo yum install git
+
+Download '''bulk_extractor''' and its submodules, then run <tt>bootstrap.sh</tt>:
+ git clone --recursive https://github.com/simsong/bulk_extractor.git
+ cd bulk_extractor
+ sh bootstrap.sh
+
+If submodules need to be updated to keep up with a changed submodule origin, please do so by typing:
+ git submodule update
+To change your repository to make it use a new master branch of a submodule:
+ cd to the submodule
+ git pull origin master
+ cd back to the bulk_extractor directory
+ git add submodule directory, then commit and push the bulk_extractor change of using the latest new submodule.
+__NOTOC__
