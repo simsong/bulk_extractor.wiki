@@ -111,6 +111,9 @@ We have developed four programs for post-processing the '''bulk_extractor''' out
 |Although forensic analysts frequently make “stop lists”—for example, a list of email addresses that appear in the operating system and should therefore be ignored—such lists have a significant problem. Because it is relatively easy to get an email address into the binary of an open source application, ignoring all of these email addresses may make it possible to cloak email addresses from forensic analysis. Our solution is to create context-sensitive stop lists, in which the feature to be stopped is presented with the context in which it occurs.
 |}
 
+== Installing bulk_extractor ==
+'''bulk_extractor''' is available for Windows, Linux, and Mac users, please see [[Installing bulk_extractor|Installing bulk_extractor]] and also the bulk_extractor README file.
+
 ==Quick Links==
 * View ChangeLog
 * [[Downloads]]
