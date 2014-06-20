@@ -73,7 +73,7 @@ For more details, please see the bulk_extractor README file.
 
 === Mac Users ===
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
- sudo port install flex autoconf automake libewf-devel
+ sudo port install flex autoconf automake libewf
 Note that libewf-devel may not be available in ports.  If it is not, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
 
 === Developers ===
