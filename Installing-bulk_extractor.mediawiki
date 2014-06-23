@@ -93,4 +93,17 @@ To change your repository to make it use a new master branch of a submodule:
  git pull origin master
  cd back to the bulk_extractor directory
  git add submodule directory, then commit and push the bulk_extractor change of using the latest new submodule.
+
+=== Cross-compiling for Windows ===
+The Windows configuration of '''bulk_extractor''' may be cross-compiled from a Fedora 20 or newer system.
+If you downloaded bulk_extractor using git (rather than downloading the .tar.gz file), run bootstrap.sh:
+ sh bootstrap.sh
+If you have previously run <tt>configure</tt> for a native build, please clean up:
+ make distclean
+Install MinGW and the libraries required for cross-compilation.  This will take some time and will require the root password:
+ cd src_win
+ ./CONFIGURE_F20.bash
+Cross-compile '''bulk_extractor''' and build the Windows installer:
+ make
+Done.  Please install the generated bulk_extractor windows installer .exe file onto your Windows system.
 __NOTOC__
