@@ -23,6 +23,7 @@ Please download and unzip the latest .tar.gz bulk_extractor distribution tarball
 
 To install globally using sudo, please type:
  cd bulk_extractor-1.5.0
+ ./configure
  make
  sudo make install
 To install in your local space without sudo, please type:
