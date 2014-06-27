@@ -4,42 +4,6 @@ Please find current bulk_extractor downloads [http://digitalcorpora.org/download
 * Stoplist file (.zip)
 * Tutorials and Documentation (.pdf)
 * pthreads source under misc/
-==Installing bulk_extractor==
-'''bulk_extractor''' runs on '''Windows''', '''Linux''', and '''Mac''' platforms.
-===Windows Users===
-* Download the latest version of the bulk_extractor Windows installer .exe file from [http://digitalcorpora.org/downloads/bulk_extractor/ here].
-* Run the bulk_extractor Windows installer.  Install either the 64-bit configuration or the 32-bit configuration, but not both.
-* Run '''Bulk Extractor Viewer''' by selecting it in the start menu.
-
-===Linux Users===
-Install the build environment.  For example on Fedora 19, please type:
- sudo yum update
- sudo yum groupinstall development-tools
- sudo yum install zeromq3-devel libxml2-devel openssl-devel tre-devel boost-devel
-Download and unzip the latest .tar.gz bulk_extractor distribution tarball from [http://digitalcorpora.org/downloads/bulk_extractor/ here]:
- Click the .tar.gz file or type "wget http://digitalcorpora.org/downloads/hashdb/hashdb-<latest version>.tar.gz".
- Right-click "Extract To..." on the file or type "tar -xvf hashdb-<latest version>.tar.gz".
-Build and install '''bulk_extrractor''' in a command window by typing:
- ./configure
- make
- sudo make install
-For more details, please see the bulk_extractor README file.
-
-=== Mac Users ===
-The install process for Mac users is similar to that for Linux users.  We recommend using MacPorts.
-
-=== Developers ===
-The '''bulk_extractor''' source code is available on GitHub at '''[https://github.com/simsong/bulk_extractor]'''.
-Install git:
- sudo yum install git
-Download '''bulk_extractor''' and its submodules from GitHub:
- git clone --recursive https://github.com/simsong/bulk_extractor.git
-Build and install '''bulk_extractor''':
- sh bootstrap.sh
- ./configure
- make
- sudo make install
-If '''bulk_extractor''' submodules need to be updated to keep up with a changed submodule origin, please do so by typing:
- git submodule update
+For installation, please see [[Installing bulk_extractor]]
 
 __NOTOC__
