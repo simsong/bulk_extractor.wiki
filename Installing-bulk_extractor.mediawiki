@@ -100,7 +100,8 @@ To change your repository to make it use a new master branch of a submodule:
  cd to the submodule
  git pull origin master
  cd back to the bulk_extractor directory
- git add submodule directory, then commit and push the bulk_extractor change of using the latest new submodule.
+ git add submodule directory,  
+ then commit and push the bulk_extractor change of using the latest new submodule.
 
 === Cross-compiling for Windows ===
 The Windows configuration of '''bulk_extractor''' may be cross-compiled from a Fedora 20 or newer system.
