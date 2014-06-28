@@ -2,6 +2,9 @@
 
 This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. For Windows, the bulk_extractor binary is built on a Linux system - see "Cross-compiling for Windows" below.
 
+For additional information, see:
+  * [Forensics Wiki Entry](http://www.forensicswiki.org/wiki/Bulk_extractor)
+
 === Windows Users ===
 # Download the latest '''bulk_extractor''' Windows installer from [http://digitalcorpora.org/downloads/bulk_extractor here].
 # Install '''bulk_extractor''' by running the downloaded Windows installer.
@@ -18,6 +21,19 @@ First, please install the build environment with the following commands:
  sudo yum install libewf-devel
  sudo yum install libxml2-devel openssl-devel tre-devel boost-devel
  sudo yum install gcc-c++
+
+Note: the following specific packages may be loaded instead of
+installing development-tools:
+  git
+  gcc
+  gcc-c++
+  autoconf
+  automake
+  libtool
+  openssl-devel
+
+If the Bulk Extractor Viewer is required, also install a Java JDK Version 6
+or newer.
 
 Next, download, build and install '''bulk_extractor'''.
 Please download and unzip the latest .tar.gz bulk_extractor distribution tarball available
@@ -82,6 +98,7 @@ For more details, please see the bulk_extractor README file.
 ==== Mac OS X Users ====
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
  sudo port install flex autoconf automake pkgconfig libewf
+
 For OS X Mavericks, libewf-devel is not available in ports.  Therefore, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
 This page is helpful: https://code.google.com/p/libewf/wiki/Building
 
@@ -95,6 +112,14 @@ Download '''bulk_extractor''' and its submodules, then run <tt>bootstrap.sh</tt>
  git clone --recursive https://github.com/simsong/bulk_extractor.git
  cd bulk_extractor
  sh bootstrap.sh
+
+If you are developing with github, after a checkout, you may wish to do this:
+
+make gitfixup   # brings every submodule to master
+CXXFLAGS="-fsanitize=address" ./configure   # Runs with ASan (requires clang & libasan to be installed)
+
+- Run -E with all of the scanners one-by-one with ASan to find scanner-specific bugs.
+Currently there seems to be a bug in email in the histogram generation process and in scan_hex
 
 If submodules need to be updated to keep up with a changed submodule origin, please do so by typing:
  git submodule update
