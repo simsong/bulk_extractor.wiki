@@ -99,8 +99,18 @@ For more details, please see the bulk_extractor README file.
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
  sudo port install flex autoconf automake pkgconfig libewf
 
-For OS X Mavericks, libewf-devel is not available in ports.  Therefore, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
+At present, libewf is too old to provide the support needed to process E01 files.
+However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
 This page is helpful: https://code.google.com/p/libewf/wiki/Building
+
+TRE is faster than libgnurx, so we recommend to download the source and then:
+
+  ./configure
+  make
+  sudo make install
+
+If you really need to read AFFLIB, you will also need to install openssldev.  Please
+note that AFF is in the process of being deprecated.
 
 === Developers ===
 The '''bulk_extractor''' source code is available on GitHub.
