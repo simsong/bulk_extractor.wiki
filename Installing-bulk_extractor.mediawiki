@@ -1,5 +1,7 @@
 '''bulk_extractor''' is available for Windows, Linux, and Mac platforms.
 
+This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. 
+
 === Windows Users ===
 # Download the latest '''bulk_extractor''' Windows installer from [http://digitalcorpora.org/downloads/bulk_extractor here].
 # Install '''bulk_extractor''' by running the downloaded installer.
