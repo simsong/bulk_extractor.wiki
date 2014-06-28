@@ -3,8 +3,7 @@
 This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. For Windows, the bulk_extractor binary is built on a Linux system - see "Cross-compiling for Windows" below.
 
 For additional information, see:
-# Forensics Wiki Entry: 
-[http://www.forensicswiki.org/wiki/Bulk_extractor]
+[Forensics Wiki Entry: http://www.forensicswiki.org/wiki/Bulk_extractor]
 
 === Windows Users ===
 # Download the latest '''bulk_extractor''' Windows installer from [http://digitalcorpora.org/downloads/bulk_extractor here].
