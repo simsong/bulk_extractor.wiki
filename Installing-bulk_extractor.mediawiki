@@ -85,7 +85,8 @@ This page is helpful: https://code.google.com/p/libewf/wiki/Building
 
 === Developers ===
 The '''bulk_extractor''' source code is available on GitHub.
-First, please install the git source code management system,, for example, in CentOS, Fedora and RHEL use yum:
+First, please install the git source code management system,, for example, 
+in CentOS, Fedora and RHEL use yum:
  sudo yum install git
 
 Download '''bulk_extractor''' and its submodules, then run <tt>bootstrap.sh</tt>:
