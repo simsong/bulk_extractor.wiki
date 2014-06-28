@@ -24,9 +24,6 @@ The libgnurx-static package is required.
 
 The LIBEWF library is recommended for access to E01 files.
 
-Packages may be installed by running the CONFIGURE_F17.sh script in src_win/.
-The additional libraries may be installed by running the CONFIGURE_LIBRARIES.sh script in src_win/.
-
 If you want to build '''bulk_extractor''' from the current development tree, then read the section Developers below.
 
 ==== Fedora Linux Users ====
@@ -201,4 +198,5 @@ Install MinGW and the libraries required for cross-compilation.  This will take 
 Cross-compile '''bulk_extractor''' and build the Windows installer:
  make
 Done.  Please install the generated bulk_extractor windows installer .exe file onto your Windows system.
+
 __NOTOC__
