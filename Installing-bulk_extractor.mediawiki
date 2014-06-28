@@ -13,6 +13,8 @@ Note: Temporarily turn off your virus checker if it refuses to download and/or i
 === Linux and OS X Users ===
 Install the build environment, then download, and follow the steps to build and install the latest version of '''bulk_extractor''' using a command line interface. 
 
+Before compiling bulk_extractor for your platform, you may need to install packages on your system which bulk_extractor requires to compile cleanly.
+
 ==== Fedora Linux Users ====
 First, please install the build environment with the following commands:
  sudo yum update
@@ -94,6 +96,11 @@ To install in your local space without sudo, please type:
  make
  make install
 For more details, please see the bulk_extractor README file.
+
+==== Debian and Ubuntu Users ====
+On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
+
+  $ sudo apt-get -y install gcc g++ flex libewf-dev 
 
 ==== Mac OS X Users ====
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
