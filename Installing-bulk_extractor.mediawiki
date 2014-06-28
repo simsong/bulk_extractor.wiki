@@ -106,7 +106,7 @@ On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
 
 ==== Mac OS X Users ====
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
- sudo port install flex autoconf automake pkgconfig libewf
+ sudo port install flex autoconf automake pkgconfig libewf tre
 
 At present, libewf is too old to provide the support needed to process E01 files.
 However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
@@ -166,6 +166,17 @@ To change your repository to make it use a new master branch of a submodule:
 In creating the bulk_extractor.so, it may be necessary to build with an older glibc. We're not sure how to do it, but one of these links may help:
 * http://forums.gentoo.org/viewtopic-t-537944.html
 * http://www.linuxforums.org/forum/gentoo-linux/85760-glibc-compiling-problem.html
+
+4. The following directories will NOT be installed with the commands provided:
+
+    python/   - bulk_extractor python tools.
+    	      	Copy them where you wish and run them directly. 
+		These tools are experimental.
+
+    plugins/  - This is for C/C++ developers only. You can develop your own
+    	      	bulk_extractor plugins which will then be run at run-time
+		if the .so or .dll files are in the same directory as
+		the bulk_extractor executable.
 
 === Cross-compiling for Windows ===
 The Windows configuration of '''bulk_extractor''' can be cross-compiled on a Fedora 20 or newer system using mingw.
