@@ -7,7 +7,7 @@
 === Linux and OS X Users ===
 Install the build environment, then download, and follow the steps to build and install the latest version of '''bulk_extractor''' using a command line interface. 
 
-=== Fedora Linux Users ===
+==== Fedora Linux Users ====
 First, please install the build environment by typing:
  sudo yum update
  sudo yum groupinstall development-tools
@@ -34,7 +34,7 @@ To install in your local space without sudo, please type:
  make install
 For more details, please see the bulk_extractor README file.
 
-=== CentOS Users ===
+==== CentOS Users ====
 Install the build environment:
  sudo yum update
  sudo yum groupinstall development tools
@@ -73,7 +73,7 @@ To install in your local space without sudo, please type:
  make install
 For more details, please see the bulk_extractor README file.
 
-=== Mac OS X Users ===
+==== Mac OS X Users ====
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
  sudo port install flex autoconf automake pkgconfig libewf
 For OS X Mavericks, libewf-devel is not available in ports.  Therefore, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
