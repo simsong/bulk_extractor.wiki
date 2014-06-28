@@ -5,13 +5,14 @@
 # Install '''bulk_extractor''' by running the downloaded installer.
 
 === Fedora/CentOS/Mac Users ===
-Install the build environment, then download, build, and install the latest version of '''bulk_extractor'''  using a command window:
+Install the build environment, then download, build, and install the latest version of '''bulk_extractor'''  using a command window
 
 === Fedora Users ===
 First, please install the build environment by typing:
  sudo yum update
  sudo yum groupinstall development-tools
  sudo yum install flex zlib-devel
+ sudo yum install libewf-devel
  sudo yum install libxml2-devel openssl-devel tre-devel boost-devel
  sudo yum install gcc-c++
 
