@@ -4,10 +4,10 @@
 # Download the latest '''bulk_extractor''' Windows installer from [http://digitalcorpora.org/downloads/bulk_extractor here].
 # Install '''bulk_extractor''' by running the downloaded installer.
 
-=== Fedora/CentOS/Mac Users ===
-Install the build environment, then download, build, and install the latest version of '''bulk_extractor'''  using a command window
+=== Linux and OS X Users ===
+Install the build environment, then download, and follow the steps to build and install the latest version of '''bulk_extractor''' using a command line interface. 
 
-=== Fedora Users ===
+=== Fedora Linux Users ===
 First, please install the build environment by typing:
  sudo yum update
  sudo yum groupinstall development-tools
@@ -18,7 +18,7 @@ First, please install the build environment by typing:
 
 Next, download, build and install '''bulk_extractor'''.
 Please download and unzip the latest .tar.gz bulk_extractor distribution tarball available
-[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example type:
+[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example, type:
  wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.0.tar.gz
  tar -xvf bulk_extractor-1.5.0.tar.gz
 
@@ -73,14 +73,15 @@ To install in your local space without sudo, please type:
  make install
 For more details, please see the bulk_extractor README file.
 
-=== Mac Users ===
+=== Mac OS X Users ===
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
  sudo port install flex autoconf automake pkgconfig libewf
-Note that libewf-devel may not be available in ports.  If it is not, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
+For OS X Mavericks, libewf-devel is not available in ports.  Therefore, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
+This page is helpful: https://code.google.com/p/libewf/wiki/Building
 
 === Developers ===
 The '''bulk_extractor''' source code is available on GitHub.
-First, please install the git source code management system:
+First, please install the git source code management system,, for example, in CentOS, Fedora and RHEL use yum:
  sudo yum install git
 
 Download '''bulk_extractor''' and its submodules, then run <tt>bootstrap.sh</tt>:
