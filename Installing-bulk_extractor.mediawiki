@@ -17,12 +17,11 @@ Install the build environment, then download, and follow the steps to build and 
 
 Before compiling bulk_extractor for your platform, you may need to install packages on your system which bulk_extractor requires to compile cleanly. See instructions below for installing packages on specific Linux or OS systems. Some general notes follow:
 
-The TRE or libgnurx regular expression library is required.  TRE is
+The TRE or libgnurx regular expression library (libgnurx-static) is required.  TRE is
 preferred because experiments indicate that it is about 10X faster.
 
-The libgnurx-static package is required.
-
-The LIBEWF library is recommended for access to E01 files.
+To read E01 files, you must install the LIBEWF package for your system (see below).
+To read AFF files, you must install the AFFLIB package for your system (see below).
 
 If you want to build '''bulk_extractor''' from the current development tree, then read the section Developers below.
 
@@ -31,7 +30,6 @@ First, please install the build environment with the following commands:
  sudo yum update
  sudo yum groupinstall development-tools
  sudo yum install flex zlib-devel
- sudo yum install libewf-devel
  sudo yum install libxml2-devel openssl-devel tre-devel boost-devel
  sudo yum install gcc-c++
 
