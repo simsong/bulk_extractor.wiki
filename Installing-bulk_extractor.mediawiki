@@ -45,7 +45,7 @@ installing development-tools:
   libtool
   openssl-devel
 
-Note: To read AFFLIB, you need to install openssl-devel.  Please
+Note: To read AFFLIB, you need to install openssl-devel and afflib-devel.  Please
 note, however, that AFF is in the process of being deprecated.
 
 If the Bulk Extractor Viewer (BEViewer) is required, also install a Java JDK Version 6
