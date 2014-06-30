@@ -122,12 +122,14 @@ On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
 ==== Mac OS X Users ====
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
  sudo port install flex autoconf automake pkgconfig
- The following might be helpful, but development code might be required. The -devel ports might not be
- available for OS X, but you try to install these ports anyhow (as they will be updated eventually):
+
+The following might be helpful, but development code might be required. The -devel ports might not be
+available for OS X, but you try to install these ports anyhow (as they will be updated eventually):
  sudo port install libewf openssl tre
 
 At present, libewf is too old to provide the support needed to process E01 files.
-However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type   ./configure && make && sudo make install
+However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type:     
+  ./configure && make && sudo make install
 This page is helpful: https://code.google.com/p/libewf/wiki/Building
 
 === Developers ===
