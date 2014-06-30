@@ -43,7 +43,13 @@ installing development-tools:
   libtool
   openssl-devel
 
-Note: To read AFFLIB, you need to install openssl-devel and afflib-devel.  Please
+If you want to read EWF (E01) files, please install the following package:
+    sudo yum install libewf-devel
+
+If you want to read AFF files, please install the following package:
+    sudo yum install afflib-devel
+
+Note: To read AFFLIB, openssl-devel and afflib-devel must be installed. Please
 note, however, that AFF is in the process of being deprecated.
 
 If the Bulk Extractor Viewer (BEViewer) is required, also install a Java JDK Version 6
