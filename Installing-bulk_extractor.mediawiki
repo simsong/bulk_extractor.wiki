@@ -127,7 +127,7 @@ The install process for Mac users is similar to that for Fedora users.  We recom
  sudo port install libewf openssl tre
 
 At present, libewf is too old to provide the support needed to process E01 files.
-However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type <tt>./configure && make && sudo make install</tt>.
+However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type   ./configure && make && sudo make install
 This page is helpful: https://code.google.com/p/libewf/wiki/Building
 
 === Developers ===
