@@ -24,7 +24,7 @@ To read E01 files, you must install the LIBEWF package for your system (see belo
 
 To read AFF files, you must install the AFFLIB package for your system (see below).
 
-If you want to build '''bulk_extractor''' from the current development tree, then read the section Developers below.
+If you want to build '''bulk_extractor''' from the current development tree, then also read the section Developers below.
 
 ==== Fedora Linux Users ====
 First, please install the build environment with the following commands:
@@ -56,8 +56,8 @@ note, however, that AFF is in the process of being deprecated.
 If the Bulk Extractor Viewer (BEViewer) is required, also install a Java JDK Version 6
 or newer.
 
-Next, download, build and install '''bulk_extractor'''.
-Please download and unzip the latest .tar.gz bulk_extractor distribution tarball available
+Next, to download, build and install a '''bulk_extractor''' release version:
+download and unzip the latest .tar.gz bulk_extractor distribution tarball available
 [http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example, type:
  wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.0.tar.gz
  tar -xvf bulk_extractor-1.5.0.tar.gz
@@ -74,7 +74,6 @@ To install in your local space without sudo, please type:
  CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
  make install
-For more details, please see the bulk_extractor README file.
 
 ==== CentOS Users ====
 Install the build environment:
@@ -97,8 +96,8 @@ Install Boost:
  ./bootstrap.sh --prefix=$HOME/local
  ./b2 link=static install
 
-Now build and install '''bulk_extractor'''.
-Please download and unzip the latest .tar.gz bulk_extractor distribution tarball available
+To build and install a released version of '''bulk_extractor''':
+download and unzip the latest .tar.gz bulk_extractor distribution tarball available
 [http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example type:
  wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.0.tar.gz
  tar -xvf bulk_extractor-1.5.0.tar.gz
@@ -114,7 +113,6 @@ To install in your local space without sudo, please type:
  CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
  make install
-For more details, please see the bulk_extractor README file.
 
 ==== Debian and Ubuntu Users ====
 On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
@@ -148,6 +146,8 @@ The bootstrap script builds the configure.ac file. Then you run ./configure to c
 
 Finally you compile with make and install the binary. 
   make && make install
+
+(Note: To install globally in a system directory, you can use sudo make install.)
 
 If you are developing with github, after a checkout, you may wish to do this:
 
