@@ -70,8 +70,7 @@ To install globally using sudo, please type:
 
 To install in your local space without sudo, please type:
  cd bulk_extractor-1.5.0
- ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local 
- CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
  make install
 
@@ -109,8 +108,7 @@ To install globally using sudo, please type:
  sudo make install
 To install in your local space without sudo, please type:
  cd bulk_extractor-1.5.0
- ./configure --with-boost=$HOME/local --prefix=$HOME/local/ --exec-prefix=$HOME/local 
- CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ ./configure --with-boost=$HOME/local --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
  make install
 
