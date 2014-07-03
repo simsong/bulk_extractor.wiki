@@ -158,7 +158,7 @@ CXXFLAGS="-fsanitize=address" ./configure   # Runs with ASan (requires clang & l
 Currently there seems to be a bug in email in the histogram generation process and in scan_hex
 
 If submodules need to be updated to keep up with a changed submodule origin, please do so by typing:
- git submodule update
+ make pull
 To change your repository to make it use a new master branch of a submodule:
  cd to the submodule
  git pull origin master
