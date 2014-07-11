@@ -1,17 +1,17 @@
 There are several scripts in tests that are useful for testing bulk_extractor. These needs to be documented here. 
 
-## Regression Testing
+==Regression Testing==
 
-### Regression testing plan for release
+===Regression testing plan for release===
 
 - Compile with and without otimization and make sure results are the same
 
 - Compare results (with --diff) from last release and current release and report on the differences.
 
-## Data
+==Data==
 The tests/Data directory contains test data files to verify the behavior of scanners, and to use in regression testing to compare results of running different versions of bulk_extractor on the same test data.  Testers should be familiar with all the bulk_extractor scanners and the feature files that the scanners use to write out data that is found. For each feature file, we list in paraenthesis the scanner(s) that write to the file. The next section lists the test files in Data and in parenthesis the sanner(s) that should find data in the test file. The last section lists each scanner and the feature files and test files associated with the scanner. 
 
-### Bulk_Extractor 1.5 Scanners
+==Bulk_Extractor 1.5 Scanners==
 - **accts**
 - **aes**
 - **base16** 	 (Disabled by default)
@@ -43,7 +43,7 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **xor** 	 (Disabled by default)
 - **zip**
 
-### Features Files
+===Features Files===
 - **es_keys.txt** (aes)
 - **bulk.txt** (bulk)
 - **ccn.txt** (accts)
@@ -92,7 +92,7 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **wordlist.txt** (wordlist)
 - **zip.txt** (zip)
 
-### Other Files
+===Other Files===
 Scanners can also write out histogram files. Is there just a subset of scanners that do this?<br />
 The histogram files mentioned in the manual include:
 - ccn_histogram.txt
@@ -108,7 +108,7 @@ The histogram files mentioned in the manual include:
 <br />
 report.xml<br />
 
-### Regression Test Files
+===Regression Test Files===
 
 These are the test files in git repository path bulk_extractor/tests/Data.<br />
 I am trying to note the scanner(s) that read each file in parents to the right.<br />
@@ -145,7 +145,7 @@ Note: The purpose of these test files still needs to be identified and associate
  - **utf8-examples.html**
  - **utf8-examples.rtf**
 
-### Map each scanner to associated feature files and test files
+===Map each scanner to associated feature files and test files===
 
 Note: This needs to be corrected and updated still.<br />
 Scanner <strong>accts</strong>   (Looks for phone numbers, credit card numbers, etc.)<br />
