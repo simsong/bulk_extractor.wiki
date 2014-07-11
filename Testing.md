@@ -167,6 +167,12 @@ Scanner <strong>accts</strong>   (Looks for phone numbers, credit card numbers, 
 	Test files: credit_card_numbers.htm
 					ssn_test.txt		
 					test-acct.txt
+Scanner **ascii85** ( )<br />
+	
+	Feature files: 
+
+	Test files:
+
 
 Scanner <strong>aes</strong>       (Detects in-memory AES keys from their key schedules.)<br />
 	
@@ -271,6 +277,13 @@ Scanner <strong>hiber</strong>    (Detects and decompresses Windows hibernation 
 	Feature files:
 
 	Test files:
+
+Scanner <strong>httpheader</strong>  (Search for web server logs)<br />
+	
+	Feature files: httpheader.txt
+
+	Test files:
+
 
 Scanner <strong>httplog</strong>  (Search for web server logs)<br />
 	
