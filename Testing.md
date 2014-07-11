@@ -226,6 +226,12 @@ Scanner <strong>exiv2</strong>    (Decodes EXIF headers in JPEGs using libexiv2 
 
 	Test files:
 
+Scanner <strong>extx</strong>    ( )<br />
+	
+	Feature files: extx.txt
+
+	Test files:
+
 Scanner <strong>facebook</strong>  (Facebook HTML -disabled by default)<br />
 	
 	Feature files: facebook.txt
@@ -281,8 +287,15 @@ Scanner <strong>kml</strong>      (Detects KML files)<br />
 
 	Test files: kml_samples.E01
 
-Scanner <strong>lightgrep</strong>	 (Description Needed)<br />
-	Feature files: 	lightgrep.txt
+Scanner <strong>json</strong>     (Detects JavaScript Object Notation files)<br />
+	
+	Feature files: json.txt
+
+	Test files:
+
+Scanner <strong>lift</strong>	 (Description Needed)<br />
+	
+Feature files: 	lift_tags.txt
 
 	Test files:
 
