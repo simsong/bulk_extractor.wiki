@@ -150,7 +150,6 @@ Note: The purpose of these test files still needs to be identified and associate
 <h3>Map each scanner to associated feature files and test files</h3>
 
 Note: This needs to be corrected and updated still.<br />
-
 Scanner <strong>accts</strong>   (Looks for phone numbers, credit card numbers, etc.)<br />
 	
 	Feature files: ccn.txt
@@ -169,13 +168,7 @@ Scanner <strong>aes</strong>       (Detects in-memory AES keys from their key sc
 
 	Test files:
 
-Scanner <strong>ascii85</strong>  (Description Needed)<br />
-	
-	Feature files:
-
-	Test files:
-
-Scanner <strong>base16</strong>  (Decodes hexadecimal test)<br />
+Scanner <strong>base16</strong>  (Decodes hexadecimal test - disabled by default)<br />
 	
 	Feature files:	hex.txt
 
@@ -188,7 +181,7 @@ Scanner <strong>base64</strong>  (Decodes BASE64 text)<br />
 	Test files: base64.eml
 					base64.emlx
 	
-Scanner <strong>bulk</strong>     (Description Needed)<br />
+** Scanner <strong>bulk</strong>     (Description Needed)<br />
 	
 	Feature files: bulk.txt
 
@@ -224,14 +217,14 @@ Scanner <strong>exif</strong>    (Decodes EXIF headers in JPEGs using built-in d
 
 	Test files:
 
-Scanner <strong>exiv2</strong>    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
+** Scanner <strong>exiv2</strong>    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
 	
 	Feature files:	exif.txt
 					gps.txt
 
 	Test files:
 
-Scanner <strong>facebook</strong>  (Facebook HTML)<br />
+Scanner <strong>facebook</strong>  (Facebook HTML -disabled by default)<br />
 	
 	Feature files: facebook.txt
 
@@ -255,7 +248,7 @@ Scanner <strong>gzip</strong>     (Detects and decompresses GZIP files and gzip 
 
 	Test files:
 
-Scanner <strong>hashdb</strong>   (Search for sector hashes/ make a sector hash database)<br />
+Scanner <strong>hashdb</strong>   (Search for sector hashes/ make a sector hash database - disabled by default)<br />
 	
 	Feature files: identified_blocks.txt
 
@@ -286,12 +279,12 @@ Scanner <strong>kml</strong>      (Detects KML files)<br />
 
 	Test files: kml_samples.E01
 
-Scanner <strong>lightgrep</strong>	 (Description Needed)<br />
+** Scanner <strong>lightgrep</strong>	 (Description Needed)<br />
 	Feature files: 	lightgrep.txt
 
 	Test files:
 
-Scanner <strong>net</strong>      (IP packet scanning and carving)<br />
+Scanner <strong>net</strong>      (IP packet scanning and carving.)<br />
 	
 	Feature files: domain.txt
 					ether.txt
@@ -302,7 +295,7 @@ Scanner <strong>net</strong>      (IP packet scanning and carving)<br />
 	Test files: NTLM-wenchao.pcap
 					skipped-packets.bin
 	
-Scanner <strong>outlook</strong>  (Decrypts Outlook Compressible Encryption.)<br />
+Scanner <strong>outlook</strong>  (Decrypts Outlook Compressible Encryption - disabled by default.)<br />
 	
 	Feature files:	
 	
@@ -320,7 +313,13 @@ Scanner <strong>rar</strong>      (RAR files)<br />
 
 	Test files:     rar_samples.tar
 
-Scanner <strong>sqlite</strong>   (SQLite3 databases - only if they are contiguous.)<br />
+Scanner <strong>sceadan</strong>  ( - disabled by default)<br />
+
+	Feature files:
+
+	Test files:
+
+ Scanner <strong>sqlite</strong>   (SQLite3 databases - only if they are contiguous.)<br />
 	
 	Feature files: sqlite.txt
 
@@ -356,13 +355,13 @@ Scanner <strong>winprefetch</strong>  (Extracts fields from Windows prefetch fil
 
 	Test files: mywinprefetch_cat
 	
-Scanner <strong>wordlist</strong>  (Builds word list for password cracking.)<br />
+Scanner <strong>wordlist</strong>  (Builds word list for password cracking - disabled by default.)<br />
 
 	Feature files: wordlist.txt
 
 	Test files:
 
-Scanner <strong>xor</strong>      (XOR obfuscation)<br />
+Scanner <strong>xor</strong>      (XOR obfuscation - disabled by default.)<br />
 
 	Feature files:
 
