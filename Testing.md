@@ -21,16 +21,18 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **email**
 - **exif**
 - **exvi2**
+- **extx**
 - **facebook** 	 (Disabled by default)
 - **find**
 - **gps**
 - **gzip**
 - **hashdb** 	 (Disabled by default)
-- **hiber**
+- **hiberfile**
 - **httpheaders**
 - **httplogs**
 - **json**
 - **kml**
+- **lift**
 - **lightgrep**
 - **net**
 - **outlook** 	 (Disabled by default)
