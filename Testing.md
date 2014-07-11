@@ -13,36 +13,37 @@ There are several scripts in tests that are useful for testing bulk_extractor. T
 The tests/Data directory contains test data files to verify the behavior of scanners, and to use in regression testing to compare results of running different versions of bulk_extractor on the same test data.  Testers should be familiar with all the feature files that bulk_extractor scanners use to write out data that is found. For each feature file, we list in paraenthesis the scanner(s) that write to the file. The next section lists the test files in Data and in parenthesis the sanner(s) that should find data in the test file. The last section lists each scanner and the feature files and test files associated with the scanner. 
 
 <h3>Bulk_Extractor 1.5 Scanners</h3>
-accts 	
-aes 	
+accts
+aes
 base16 	 (Disabled by default)
-base64 	
-elf 	
-email 	
-exif 	
+base64
+elf
+email
+exif
 facebook 	 (Disabled by default)
-find 	
-gps 	
-gzip 	
+find
+gps	
+gzip
 hashdb 	 (Disabled by default)
-hiber 	
-httplogs 	
-json 	
-kml 	
-net 	
+hiber
+httplogs
+json
+kml
+net
 outlook 	 (Disabled by default)
-pdf 	
-rar 	
+pdf	
+rar
 sceadan 	 (Disabled by default)
-sqlite 	
-vcard 	
-windirs 	
-winlnk 	
-winpe 	
-winprefetch 	
+sqlite
+vcard
+windirs
+winlnk
+winpe
+winprefetch
 wordlist 	 (Disabled by default)
 xor 	 (Disabled by default)
-zip 	
+zip
+
 <h3>Features Files</h3>
 
 <strong>es_keys.txt</strong> (scan_aes)<br />
