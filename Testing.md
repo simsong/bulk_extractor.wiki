@@ -46,67 +46,67 @@ The tests/Data directory contains test data files to verify the behavior of scan
 
 <h3>Features Files</h3>
 
-<strong>es_keys.txt</strong> (scan_aes)<br />
-<strong>bulk.txt</strong> (scan_bulk)<br />
-<strong>ccn.txt</strong> (scan_accts)<br />
-<strong>ccn_track2.txt</strong> (scan_accts)<br />
-<strong>domain.txt</strong> (scan_email)<br />
-<strong>elf.txt</strong> (scan_elf)<br />
-<strong>email.txt</strong> (scan_email)<br />
-<strong>ether.txt</strong> (scan_net, scan_email)<br />
-<strong>exif.txt</strong> (scan_exif, scan_exiv2)<br />
-<strong>extx.txt</strong> (scan_extx)<br />
-<strong>facebook.txt</strong> (scan_facebook)<br />
-<strong>find.txt</strong> (scan_find)<br />
-<strong>gps.txt</strong> (scan_gps, scan_exif, scan_exiv2)<br />
-<strong>hex.txt</strong> (scan_base16)<br />
-<strong>httpheader.txt</strong> (scan_httpheader)<br />
-<strong>httplogs.txt</strong> (scan_httplogs)<br />
-<strong>identified_blocks.txt</strong> (scan_hashdb)<br />
-<strong>ip.txt</strong> (scan_net)<br />
-<strong>jpeg_carved.txt</strong> (scan_exif)<br />
-<strong>json.txt</strong> (scan_json)<br />
-<strong>kml.txt</strong> (scan_kml)<br />
-<strong>lift_tags.txt</strong> (scan_lift)<br />
-<strong>lightgrep.txt</strong> (scan_lightgrep)<br />
-<strong>packets.pcap</strong> (scan_net)<br />
-<strong>pii.txt</strong> (scan_accts)<br />
-<strong>pipe.txt</strong> (scan_pipe)<br />
-<strong>rar.txt</strong> (scan_rar)<br />
-<strong>rfc822.txt</strong> (scan_email)<br />
-<strong>sceadan.txt</strong> (scan_sceadan)<br />
-<strong>sqlite.txt</strong> (scan_sqlite)<br />
-<strong>tcp.txt</strong> (scan_net)<br />
-<strong>telephone.txt</strong> (scan_accts)<br />
-<strong>unrar_carved.txt</strong> (scan_rar)<br />
-<strong>unzip_carved.txt</strong> (scan_zip)<br />
-<strong>url.txt</strong> (scan_email)<br />
-<strong>url_facebook-address.txt</strong> (scan_email)<br />
-<strong>url_facebook-id.txt</strong> (scan_email)<br />
-<strong>url_microsoft-live.txt</strong> (scan_email)<br />
-<strong>url_searches.txt</strong> (scan_email)<br />
-<strong>url_services.txt</strong> (scan_email)<br />
-<strong>vcard.txt</strong> (scan_vcard)<br />
-<strong>windirs.txt</strong> (scan_windirs)<br />
-<strong>winlnk.txt</strong> (scan_winlnk)<br />
-<strong>winpe.txt</strong> (scan_winpe)<br />
-<strong>winprefetch.txt</strong> (scan_winprefetch)<br />
-<strong>wordlist.txt</strong> (scan_wordlist)<br />
-<strong>zip.txt</strong> (scan_zip)<br />
+- <strong>es_keys.txt</strong> (scan_aes)<br />
+- <strong>bulk.txt</strong> (scan_bulk)<br />
+- <strong>ccn.txt</strong> (scan_accts)<br />
+- <strong>ccn_track2.txt</strong> (scan_accts)<br />
+- <strong>domain.txt</strong> (scan_email)<br />
+- <strong>elf.txt</strong> (scan_elf)<br />
+- <strong>email.txt</strong> (scan_email)<br />
+- <strong>ether.txt</strong> (scan_net, scan_email)<br />
+- <strong>exif.txt</strong> (scan_exif, scan_exiv2)<br />
+- <strong>extx.txt</strong> (scan_extx)<br />
+- <strong>facebook.txt</strong> (scan_facebook)<br />
+- <strong>find.txt</strong> (scan_find)<br />
+- <strong>gps.txt</strong> (scan_gps, scan_exif, scan_exiv2)<br />
+- <strong>hex.txt</strong> (scan_base16)<br />
+- <strong>httpheader.txt</strong> (scan_httpheader)<br />
+- <strong>httplogs.txt</strong> (scan_httplogs)<br />
+- <strong>identified_blocks.txt</strong> (scan_hashdb)<br />
+- <strong>ip.txt</strong> (scan_net)<br />
+- <strong>jpeg_carved.txt</strong> (scan_exif)<br />
+- <strong>json.txt</strong> (scan_json)<br />
+- <strong>kml.txt</strong> (scan_kml)<br />
+- <strong>lift_tags.txt</strong> (scan_lift)<br />
+- <strong>lightgrep.txt</strong> (scan_lightgrep)<br />
+- <strong>packets.pcap</strong> (scan_net)<br />
+- <strong>pii.txt</strong> (scan_accts)<br />
+- <strong>pipe.txt</strong> (scan_pipe)<br />
+- <strong>rar.txt</strong> (scan_rar)<br />
+- <strong>rfc822.txt</strong> (scan_email)<br />
+- <strong>sceadan.txt</strong> (scan_sceadan)<br />
+- <strong>sqlite.txt</strong> (scan_sqlite)<br />
+- <strong>tcp.txt</strong> (scan_net)<br />
+- <strong>telephone.txt</strong> (scan_accts)<br />
+- <strong>unrar_carved.txt</strong> (scan_rar)<br />
+- <strong>unzip_carved.txt</strong> (scan_zip)<br />
+- <strong>url.txt</strong> (scan_email)<br />
+- <strong>url_facebook-address.txt</strong> (scan_email)<br />
+- <strong>url_facebook-id.txt</strong> (scan_email)<br />
+- <strong>url_microsoft-live.txt</strong> (scan_email)<br />
+- <strong>url_searches.txt</strong> (scan_email)<br />
+- <strong>url_services.txt</strong> (scan_email)<br />
+- <strong>vcard.txt</strong> (scan_vcard)<br />
+- <strong>windirs.txt</strong> (scan_windirs)<br />
+- <strong>winlnk.txt</strong> (scan_winlnk)<br />
+- <strong>winpe.txt</strong> (scan_winpe)<br />
+- <strong>winprefetch.txt</strong> (scan_winprefetch)<br />
+- <strong>wordlist.txt</strong> (scan_wordlist)<br />
+- <strong>zip.txt</strong> (scan_zip)<br />
 
 <h4>Other Files</h4>
 Scanners can also write out histogram files. Is there just a subset of scanners that do this?<br />
-The histogram files mentioned in the manual include:<br />
-ccn_histogram.txt<br />
-ccn_histogram_track2.txt<br />
-domain_histogram.txt<br />
-ether_histogram.txt<br />
-find_histogram.txt<br />
-ip_histogram.txt<br />
-lightgrep_histogram.txt<br />
-tcp_histogram.txt<br />
-telephone_histogram.txt<br />
-wordlist_histogram.txt	<br />
+The histogram files mentioned in the manual include:
+- ccn_histogram.txt
+- ccn_histogram_track2.txt
+- domain_histogram.txt
+- ether_histogram.txt
+- find_histogram.txt
+- ip_histogram.txt
+- lightgrep_histogram.txt
+- tcp_histogram.txt
+- telephone_histogram.txt
+- wordlist_histogram.txt
 <br />
 report.xml<br />
 
@@ -117,35 +117,35 @@ I am trying to note the scanner(s) that read each file in parents to the right.<
 <br />
 Note: The purpose of these test files still needs to be identified and associated with one or more scanners.<br />
 
-- <strong>5.psd</strong><br />
-- <strong>ansi.E01</strong><br />
-- <strong>base64.eml</strong> (scan_base64)<br />
-- <strong>base64.emlx</strong> (scan_base64)<br />
-- <strong>beth.odt</strong><br />
-- <strong>bitcoin.txt</strong><br />
-- <strong>bitlocker.tar</strong><br />
-- <strong>credit_card_numbers.htm</strong> (scan_accounts)<br />
-- <strong>deployPkg.dll.lnk</strong> (scan_winlnk?)<br />
-- <strong>FIREFOX.EXE-18ACFCFF.pf</strong><br />
-- <strong>german_ansi.E01</strong><br />
-- <strong>german_utf8.E01</strong><br />
-- <strong>kml_samples.E01</strong> (scan_kml)<br />
-- <strong>MEGATRON-psd7909</strong><br />
-- <strong>mywinprefetch_cat</strong> (scan_winprefetch)<br />
-- <strong>nps-2010-emails.E01</strong> (scan_email)<br />
-- <strong>NTLM-wenchao.pcap</strong> (scan_net)<br />
-- <strong>pdf_fragment</strong> (scan_pdf)<br />
-- <strong>rar_samples.tar</strong> (scan_rar)<br />
-- <strong>skipped-packets.bin</strong> (scan_net)<br />
-- <strong>ssn_test.txt</strong> (scan_accounts)<br />
-- <strong>test-acct.txt</strong> (scan_accounts)<br />
-- <strong>test-urls.txt</strong> (scan_email)<br />
-- <strong>testfile2_ANSI.txt</strong><br />
-- <strong>testfile2_UTF-8.txt</strong><br />
-- <strong>utf8-examples.txt</strong><br />
-- <strong>testpage.bin</strong><br />
-- <strong>utf8-examples.html</strong><br />
-- <strong>utf8-examples.rtf</strong><br />
+ - <strong>5.psd</strong><br />
+ - <strong>ansi.E01</strong><br />
+ - <strong>base64.eml</strong> (scan_base64)<br />
+ - <strong>base64.emlx</strong> (scan_base64)<br />
+ - <strong>beth.odt</strong><br />
+ - <strong>bitcoin.txt</strong><br />
+ - <strong>bitlocker.tar</strong><br />
+ - <strong>credit_card_numbers.htm</strong> (scan_accounts)<br />
+ - <strong>deployPkg.dll.lnk</strong> (scan_winlnk?)<br />
+ - <strong>FIREFOX.EXE-18ACFCFF.pf</strong><br />
+ - <strong>german_ansi.E01</strong><br />
+ - <strong>german_utf8.E01</strong><br />
+ - <strong>kml_samples.E01</strong> (scan_kml)<br />
+ - <strong>MEGATRON-psd7909</strong><br />
+ - <strong>mywinprefetch_cat</strong> (scan_winprefetch)<br />
+ - <strong>nps-2010-emails.E01</strong> (scan_email)<br />
+ - <strong>NTLM-wenchao.pcap</strong> (scan_net)<br />
+ - <strong>pdf_fragment</strong> (scan_pdf)<br />
+ - <strong>rar_samples.tar</strong> (scan_rar)<br />
+ - <strong>skipped-packets.bin</strong> (scan_net)<br />
+ - <strong>ssn_test.txt</strong> (scan_accounts)<br />
+ - <strong>test-acct.txt</strong> (scan_accounts)<br />
+ - <strong>test-urls.txt</strong> (scan_email)<br />
+ - <strong>testfile2_ANSI.txt</strong><br />
+ - <strong>testfile2_UTF-8.txt</strong><br />
+ - <strong>utf8-examples.txt</strong><br />
+ - <strong>testpage.bin</strong><br />
+ - <strong>utf8-examples.html</strong><br />
+ - <strong>utf8-examples.rtf</strong><br />
 
 <h3>Map each scanner to associated feature files and test files</h3>
 
