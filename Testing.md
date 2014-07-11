@@ -156,7 +156,7 @@ Note: The purpose of these test files still needs to be identified and associate
 ### Map each scanner to associated feature files and test files
 
 Note: This needs to be corrected and updated still.<br />
-Scanner <strong>accts</strong>   (Looks for phone numbers, credit card numbers, etc.)<br />
+ - Scanner **accts**   (Looks for phone numbers, credit card numbers, etc.)<br />
 	
 	Feature files: ccn.txt
 					ccn_track2.txt
@@ -174,38 +174,38 @@ Scanner **ascii85** ( )<br />
 	Test files:
 
 
-Scanner <strong>aes</strong>       (Detects in-memory AES keys from their key schedules.)<br />
+ - Scanner **aes**       (Detects in-memory AES keys from their key schedules.)<br />
 	
 	Feature files:  aes_keys.txt
 
 	Test files:
 
-Scanner <strong>base16</strong>  (Decodes hexadecimal test - disabled by default)<br />
+ - Scanner **base16**  (Decodes hexadecimal test - disabled by default)<br />
 	
 	Feature files:	hex.txt
 
 	Test files:
 
-Scanner <strong>base64</strong>  (Decodes BASE64 text)<br />
+ - Scanner **base64**  (Decodes BASE64 text)<br />
 	
 	Feature files: 
 
 	Test files: base64.eml
 					base64.emlx
 	
-Scanner <strong>bulk</strong>     (Description Needed)<br />
+ - Scanner **bulk**     (Description Needed)<br />
 	
 	Feature files: bulk.txt
 
 	Test files:
 
-Scanner <strong>elf</strong>     (Detects and decodes ELF headers)<br />
+ - Scanner **elf**     (Detects and decodes ELF headers)<br />
 	
 	Feature files: elf.txt
 
 	Test files:
 
-Scanner <strong>email</strong>    (Description Needed)<br />
+ - Scanner **email**    (Description Needed)<br />
 	
 	Feature files: 	domain.txt
 					email.txt
@@ -221,7 +221,7 @@ Scanner <strong>email</strong>    (Description Needed)<br />
 	Test files: nps-2010-emails.E01
 					test-urls.txt
 
-Scanner <strong>exif</strong>    (Decodes EXIF headers in JPEGs using built-in decoder.)<br />
+ - Scanner **exif**    (Decodes EXIF headers in JPEGs using built-in decoder.)<br />
 	
 	Feature files: 	exif.txt 
 					gps.txt
@@ -229,94 +229,94 @@ Scanner <strong>exif</strong>    (Decodes EXIF headers in JPEGs using built-in d
 
 	Test files:
 
-Scanner <strong>exiv2</strong>    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
+ - Scanner **exiv2**    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
 	
 	Feature files:	exif.txt
 					gps.txt
 
 	Test files:
 
-Scanner <strong>extx</strong>    ( )<br />
+ - Scanner **extx**    ( )<br />
 	
 	Feature files: extx.txt
 
 	Test files:
 
-Scanner <strong>facebook</strong>  (Facebook HTML -disabled by default)<br />
+ - Scanner **facebook**  (Facebook HTML -disabled by default)<br />
 	
 	Feature files: facebook.txt
 
 	Test files:
 
-Scanner <strong>find</strong>     (Does keyword searching)<br />
+ - Scanner **find**     (Does keyword searching)<br />
 	
 	Feature files: 	find.txt
 
 	Test files: 
 
-Scanner <strong>gps</strong>      (Detects XML from Garmin GPS devices)<br />
+ - Scanner **gps**      (Detects XML from Garmin GPS devices)<br />
 	
 	Feature files: gps.txt
 
 	Test files:
 
-Scanner <strong>gzip</strong>     (Detects and decompresses GZIP files and gzip stream)<br />
+ - Scanner **gzip**     (Detects and decompresses GZIP files and gzip stream)<br />
 	
 	Feature files: zip.txt
 
 	Test files:
 
-Scanner <strong>hashdb</strong>  (Search for sector hashes/ make a sector hash database - disabled by default)<br />
+ - Scanner **hashdb**  (Search for sector hashes/ make a sector hash database - disabled by default)<br />
 	
 	Feature files: identified_blocks.txt
 
 	Test files:
 
-Scanner <strong>hiber</strong>    (Detects and decompresses Windows hibernation fragments)<br />
+ - Scanner **hiber**    (Detects and decompresses Windows hibernation fragments)<br />
 	
 	Feature files:
 
 	Test files:
 
-Scanner <strong>httpheader</strong>  (Search for web server logs)<br />
+ - Scanner **httpheader**  (Search for web server logs)<br />
 	
 	Feature files: httpheader.txt
 
 	Test files:
 
 
-Scanner <strong>httplog</strong>  (Search for web server logs)<br />
+ - Scanner **httplog**  (Search for web server logs)<br />
 	
 	Feature files: httplog.txt
 
 	Test files:
 
-Scanner <strong>json</strong>     (Detects JavaScript Object Notation files)<br />
+ - Scanner **json**     (Detects JavaScript Object Notation files)<br />
 	
 	Feature files: json.txt
 
 	Test files:
 
-Scanner <strong>kml</strong>      (Detects KML files)<br />
+ - Scanner **kml**      (Detects KML files)<br />
 	
 	Feature files:  gps.txt
 					kml.txt
 
 	Test files: kml_samples.E01
 
-Scanner <strong>json</strong>     (Detects JavaScript Object Notation files)<br />
+ - Scanner **json**     (Detects JavaScript Object Notation files)<br />
 	
 	Feature files: json.txt
 
 	Test files:
 
-Scanner <strong>lift</strong>	 (Description Needed)<br />
+ - Scanner **lift**	 (Description Needed)<br />
 	
 Feature files: 	lift_tags.txt
 
 	Test files:
 
-Scanner <strong>net</strong>      (IP packet scanning and carving.)<br />
+ - Scanner **net**      (IP packet scanning and carving.)<br />
 	
 	Feature files: domain.txt
 					ether.txt
@@ -327,79 +327,79 @@ Scanner <strong>net</strong>      (IP packet scanning and carving.)<br />
 	Test files: NTLM-wenchao.pcap
 					skipped-packets.bin
 	
-Scanner <strong>outlook</strong>  (Decrypts Outlook Compressible Encryption - disabled by default.)<br />
+ - Scanner **outlook**  (Decrypts Outlook Compressible Encryption - disabled by default.)<br />
 	
 	Feature files:	
 	
 	Test files:
 
-Scanner <strong>pdf</strong>      (Extracts text from some kinds of PDF files.)<br />
+ - Scanner **pdf**      (Extracts text from some kinds of PDF files.)<br />
 
 	Feature files:
 
 	Test files: pdf_fragment
 	
-Scanner <strong>rar</strong>      (RAR files)<br />
+ - Scanner **rar**      (RAR files)<br />
 	
 	Feature files:	rar.txt
 
 	Test files:     rar_samples.tar
 
-Scanner <strong>sceadan</strong>  ( - disabled by default)<br />
+ - Scanner **sceadan**  ( - disabled by default)<br />
 
 	Feature files:
 
 	Test files:
 
- Scanner <strong>sqlite</strong>   (SQLite3 databases - only if they are contiguous.)<br />
+  - Scanner **sqlite**   (SQLite3 databases - only if they are contiguous.)<br />
 	
 	Feature files: sqlite.txt
 
 	Test files:
 
-Scanner <strong>vcard</strong>    (Carves VCARD files.)<br />
+ - Scanner **vcard**    (Carves VCARD files.)<br />
 	
 	Feature files: vcard.txt
 
 	Test files:
 
-Scanner <strong>windirs</strong>  (Windows directory entries)<br />
+ - Scanner **windirs**  (Windows directory entries)<br />
 	
 	Feature files: windirs.txt
 
 	Test files:
 
-Scanner <strong>winlnk</strong>   (Windows LNK files)<br />
+ - Scanner **winlnk**   (Windows LNK files)<br />
 	
 	Feature files: winlnk.txt
 
 	Test files:    deployPkg.dll.lnk
 
-Scanner <strong>winpe</strong>     (Description Needed)<br />
+ - Scanner **winpe**     (Description Needed)<br />
 	
 	Feature files: winpe.txt
 
 	Test files:
 
-Scanner <strong>winprefetch</strong>  (Extracts fields from Windows prefetch files and file fragments.)<br />
+ - Scanner **winprefetch**  (Extracts fields from Windows prefetch files and file fragments.)<br />
 	
 	Feature files: winprefetch.txt
 
 	Test files: mywinprefetch_cat
 	
-Scanner <strong>wordlist</strong>  (Builds word list for password cracking - disabled by default.)<br />
+ - Scanner **wordlist**  (Builds word list for password cracking - disabled by default.)<br />
 
 	Feature files: wordlist.txt
 
 	Test files:
 
-Scanner <strong>xor</strong>      (XOR obfuscation - disabled by default.)<br />
+ - Scanner **xor**      (XOR obfuscation - disabled by default.)<br />
 
 	Feature files:
 
 	Test files:
 
-Scanner <strong>zip</strong>      (Detects and decompresses ZIP files and zlib streams.)<br />
+ - Scanner **zip**      (Detects and decompresses ZIP files and zlib streams.)<br />
 	
 	Feature files: zip.txt
 
