@@ -181,7 +181,7 @@ Scanner <strong>base64</strong>  (Decodes BASE64 text)<br />
 	Test files: base64.eml
 					base64.emlx
 	
-** Scanner <strong>bulk</strong>     (Description Needed)<br />
+Scanner <strong>bulk</strong>     (Description Needed)<br />
 	
 	Feature files: bulk.txt
 
@@ -217,7 +217,7 @@ Scanner <strong>exif</strong>    (Decodes EXIF headers in JPEGs using built-in d
 
 	Test files:
 
-** Scanner <strong>exiv2</strong>    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
+Scanner <strong>exiv2</strong>    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
 	
 	Feature files:	exif.txt
 					gps.txt
@@ -248,7 +248,7 @@ Scanner <strong>gzip</strong>     (Detects and decompresses GZIP files and gzip 
 
 	Test files:
 
-Scanner <strong>hashdb</strong>   (Search for sector hashes/ make a sector hash database - disabled by default)<br />
+Scanner <strong>hashdb</strong>  (Search for sector hashes/ make a sector hash database - disabled by default)<br />
 	
 	Feature files: identified_blocks.txt
 
@@ -279,7 +279,7 @@ Scanner <strong>kml</strong>      (Detects KML files)<br />
 
 	Test files: kml_samples.E01
 
-** Scanner <strong>lightgrep</strong>	 (Description Needed)<br />
+Scanner <strong>lightgrep</strong>	 (Description Needed)<br />
 	Feature files: 	lightgrep.txt
 
 	Test files:
