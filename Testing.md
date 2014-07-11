@@ -1,3 +1,12 @@
++----------+----------------+------------+
+| Scanners | Features Files | Test Files |
++----------+----------------+------------+
+|          |                |            |
++----------+----------------+------------+
+|          |                |            |
++----------+----------------+------------+
+
+
 There are several scripts in tests that are useful for testing bulk_extractor. These needs to be documented here. 
 
 ## Regression Testing
