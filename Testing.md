@@ -13,6 +13,7 @@ The tests/Data directory contains test data files to verify the behavior of scan
 
 ## Bulk_Extractor 1.5 Scanners
 - **accts**
+- **ascii85**
 - **aes**
 - **base16** 	 (Disabled by default)
 - **base64**
@@ -36,6 +37,7 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **lightgrep**
 - **net**
 - **outlook** 	 (Disabled by default)
+- **pipe**
 - **pdf**
 - **rar**
 - **sceadan** 	 (Disabled by default)
