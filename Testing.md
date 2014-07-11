@@ -117,35 +117,35 @@ I am trying to note the scanner(s) that read each file in parents to the right.<
 <br />
 Note: The purpose of these test files still needs to be identified and associated with one or more scanners.<br />
 
-<strong>5.psd</strong><br />
-<strong>ansi.E01</strong><br />
-<strong>base64.eml</strong> (scan_base64)<br />
-<strong>base64.emlx</strong> (scan_base64)<br />
-<strong>beth.odt</strong><br />
-<strong>bitcoin.txt</strong><br />
-<strong>bitlocker.tar</strong><br />
-<strong>credit_card_numbers.htm</strong> (scan_accounts)<br />
-<strong>deployPkg.dll.lnk</strong> (scan_winlnk?)<br />
-<strong>FIREFOX.EXE-18ACFCFF.pf</strong><br />
-<strong>german_ansi.E01</strong><br />
-<strong>german_utf8.E01</strong><br />
-<strong>kml_samples.E01</strong> (scan_kml)<br />
-<strong>MEGATRON-psd7909</strong><br />
-<strong>mywinprefetch_cat</strong> (scan_winprefetch)<br />
-<strong>nps-2010-emails.E01</strong> (scan_email)<br />
-<strong>NTLM-wenchao.pcap</strong> (scan_net)<br />
-<strong>pdf_fragment</strong> (scan_pdf)<br />
-<strong>rar_samples.tar</strong> (scan_rar)<br />
-<strong>skipped-packets.bin</strong> (scan_net)<br />
-<strong>ssn_test.txt</strong> (scan_accounts)<br />
-<strong>test-acct.txt</strong> (scan_accounts)<br />
-<strong>test-urls.txt</strong> (scan_email)<br />
-<strong>testfile2_ANSI.txt</strong><br />
-<strong>testfile2_UTF-8.txt</strong><br />
-<strong>utf8-examples.txt</strong><br />
-<strong>testpage.bin</strong><br />
-<strong>utf8-examples.html</strong><br />
-<strong>utf8-examples.rtf</strong><br />
+- <strong>5.psd</strong><br />
+- <strong>ansi.E01</strong><br />
+- <strong>base64.eml</strong> (scan_base64)<br />
+- <strong>base64.emlx</strong> (scan_base64)<br />
+- <strong>beth.odt</strong><br />
+- <strong>bitcoin.txt</strong><br />
+- <strong>bitlocker.tar</strong><br />
+- <strong>credit_card_numbers.htm</strong> (scan_accounts)<br />
+- <strong>deployPkg.dll.lnk</strong> (scan_winlnk?)<br />
+- <strong>FIREFOX.EXE-18ACFCFF.pf</strong><br />
+- <strong>german_ansi.E01</strong><br />
+- <strong>german_utf8.E01</strong><br />
+- <strong>kml_samples.E01</strong> (scan_kml)<br />
+- <strong>MEGATRON-psd7909</strong><br />
+- <strong>mywinprefetch_cat</strong> (scan_winprefetch)<br />
+- <strong>nps-2010-emails.E01</strong> (scan_email)<br />
+- <strong>NTLM-wenchao.pcap</strong> (scan_net)<br />
+- <strong>pdf_fragment</strong> (scan_pdf)<br />
+- <strong>rar_samples.tar</strong> (scan_rar)<br />
+- <strong>skipped-packets.bin</strong> (scan_net)<br />
+- <strong>ssn_test.txt</strong> (scan_accounts)<br />
+- <strong>test-acct.txt</strong> (scan_accounts)<br />
+- <strong>test-urls.txt</strong> (scan_email)<br />
+- <strong>testfile2_ANSI.txt</strong><br />
+- <strong>testfile2_UTF-8.txt</strong><br />
+- <strong>utf8-examples.txt</strong><br />
+- <strong>testpage.bin</strong><br />
+- <strong>utf8-examples.html</strong><br />
+- <strong>utf8-examples.rtf</strong><br />
 
 <h3>Map each scanner to associated feature files and test files</h3>
 
