@@ -1,18 +1,17 @@
 There are several scripts in tests that are useful for testing bulk_extractor. These needs to be documented here. 
 
+==Regression Testing==
 
-<h2>Regression Testing</h2>
-
-<h3>Regression testing plan for release</h3>
+===Regression testing plan for release==
 
 - Compile with and without otimization and make sure results are the same
 
 - Compare results (with --diff) from last release and current release and report on the differences.
 
-<h2>Data</h2>
+==Data==
 The tests/Data directory contains test data files to verify the behavior of scanners, and to use in regression testing to compare results of running different versions of bulk_extractor on the same test data.  Testers should be familiar with all the bulk_extractor scanners and the feature files that the scanners use to write out data that is found. For each feature file, we list in paraenthesis the scanner(s) that write to the file. The next section lists the test files in Data and in parenthesis the sanner(s) that should find data in the test file. The last section lists each scanner and the feature files and test files associated with the scanner. 
 
-<h3>Bulk_Extractor 1.5 Scanners</h3>
+===Bulk_Extractor 1.5 Scanners===
 - accts
 - aes
 - base16 	 (Disabled by default)
@@ -44,7 +43,7 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - xor 	 (Disabled by default)
 - zip
 
-<h3>Features Files</h3>
+===Features Files===
 
 - <strong>es_keys.txt</strong> (scan_aes)<br />
 - <strong>bulk.txt</strong> (scan_bulk)<br />
@@ -94,7 +93,7 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - <strong>wordlist.txt</strong> (scan_wordlist)<br />
 - <strong>zip.txt</strong> (scan_zip)<br />
 
-<h4>Other Files</h4>
+===Other Files===
 Scanners can also write out histogram files. Is there just a subset of scanners that do this?<br />
 The histogram files mentioned in the manual include:
 - ccn_histogram.txt
@@ -110,7 +109,7 @@ The histogram files mentioned in the manual include:
 <br />
 report.xml<br />
 
-<h3>Regression Test Files</h3>
+===Regression Test Files===
 
 These are the test files in git repository path bulk_extractor/tests/Data.<br />
 I am trying to note the scanner(s) that read each file in parents to the right.<br />
@@ -147,7 +146,7 @@ Note: The purpose of these test files still needs to be identified and associate
  - <strong>utf8-examples.html</strong><br />
  - <strong>utf8-examples.rtf</strong><br />
 
-<h3>Map each scanner to associated feature files and test files</h3>
+===Map each scanner to associated feature files and test files===
 
 Note: This needs to be corrected and updated still.<br />
 Scanner <strong>accts</strong>   (Looks for phone numbers, credit card numbers, etc.)<br />
