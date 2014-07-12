@@ -354,11 +354,11 @@ Feature files:
 
  - Scanner **sceadan**  ( - disabled by default)<br />
 
-	Feature files:
+	  - Feature files:
 
-	Test files:
+	  - Test files:
 
-  - Scanner **sqlite**   (SQLite3 databases - only if they are contiguous.)<br />
+ - Scanner **sqlite**   (SQLite3 databases - only if they are contiguous.)<br />
 	
 	Feature files: sqlite.txt
 
