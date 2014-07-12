@@ -175,7 +175,7 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **base16**  (decodes hexadecimal test - disabled by default)<br />
+ - Scanner **base16**  (decodes hexadecimal test - disabled by default.)<br />
 	
 	  - Feature files:	hex.txt
 
@@ -223,7 +223,7 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **facebook**  (detects Facebook HTML -disabled by default)<br />
+ - Scanner **facebook**  (detects Facebook HTML -disabled by default.)<br />
 	
 	  - Feature files: facebook.txt
 
@@ -247,7 +247,7 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **hashdb**  (searches for sector hashes/ make a sector hash database - disabled by default)<br />
+ - Scanner **hashdb**  (searches for sector hashes/ make a sector hash database - disabled by default.)<br />
 	
 	  - Feature files: identified_blocks.txt
 
@@ -311,8 +311,7 @@ Note: This needs to be corrected and updated still.<br />
 					packets.pcap
 					tcp.txt
 					
-	  - Test files: NTLM-wenchao.pcap
-					skipped-packets.bin
+	  - Test files: NTLM-wenchao.pcap skipped-packets.bin
 	
  - Scanner **outlook**  (decrypts Outlook Compressible Encryption - disabled by default.)<br />
 	
