@@ -167,7 +167,7 @@ Note: This needs to be corrected and updated still.<br />
 	Test files: credit_card_numbers.htm
 					ssn_test.txt		
 					test-acct.txt
-Scanner **ascii85** ( )<br />
+ - Scanner **ascii85** ( )<br />
 	
 	Feature files: 
 
@@ -272,7 +272,7 @@ Scanner **ascii85** ( )<br />
 
 	Test files:
 
- - Scanner **hiber**    (Detects and decompresses Windows hibernation fragments)<br />
+ - Scanner **hiberfile**    (Detects and decompresses Windows hibernation fragments)<br />
 	
 	Feature files:
 
