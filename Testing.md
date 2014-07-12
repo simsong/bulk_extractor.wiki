@@ -100,7 +100,7 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **wordlist.txt** (wordlist)
 - **zip.txt** (zip)
 
-### Other Files
+#### Other Files
 Scanners can also write out histogram files. Is there just a subset of scanners that do this?<br />
 The histogram files mentioned in the manual include:
 - ccn_histogram.txt
