@@ -316,6 +316,13 @@ Feature files: 	lift_tags.txt
 
 	Test files:
 
+ - Scanner **lightgrep**	 (Description Needed)<br />
+	
+Feature files: 
+
+	Test files:
+
+
  - Scanner **net**      (IP packet scanning and carving.)<br />
 	
 	Feature files: domain.txt
