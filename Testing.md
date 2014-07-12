@@ -158,56 +158,56 @@ Note: The purpose of these test files still needs to be identified and associate
 Note: This needs to be corrected and updated still.<br />
  - Scanner **accts**   (Looks for phone numbers, credit card numbers, etc.)<br />
 	
-	Feature files: ccn.txt
+	  - Feature files: ccn.txt
 					ccn_track2.txt
 					domain.txt
 					pii.txt
 					telephone.txt
 
-	Test files: credit_card_numbers.htm
+	  - Test files: credit_card_numbers.htm
 					ssn_test.txt		
 					test-acct.txt
  - Scanner **ascii85** ( )<br />
 	
-	Feature files: 
+	  - Feature files: 
 
-	Test files:
+	  - Test files:
 
 
  - Scanner **aes**       (Detects in-memory AES keys from their key schedules.)<br />
 	
-	Feature files:  aes_keys.txt
+	  - Feature files:  aes_keys.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **base16**  (Decodes hexadecimal test - disabled by default)<br />
 	
-	Feature files:	hex.txt
+	  - Feature files:	hex.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **base64**  (Decodes BASE64 text)<br />
 	
-	Feature files: 
+	  - Feature files: 
 
-	Test files: base64.eml
+	  - Test files: base64.eml
 					base64.emlx
 	
  - Scanner **bulk**     (Description Needed)<br />
 	
-	Feature files: bulk.txt
+	  - Feature files: bulk.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **elf**     (Detects and decodes ELF headers)<br />
 	
-	Feature files: elf.txt
+	  - Feature files: elf.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **email**    (Description Needed)<br />
 	
-	Feature files: 	domain.txt
+	  - Feature files: 	domain.txt
 					email.txt
 					ether.txt
 					rfc822.txt
@@ -218,139 +218,139 @@ Note: This needs to be corrected and updated still.<br />
 					url_searches.txt
 					url_services.txt
 
-	Test files: nps-2010-emails.E01
+	  - Test files: nps-2010-emails.E01
 					test-urls.txt
 
  - Scanner **exif**    (Decodes EXIF headers in JPEGs using built-in decoder.)<br />
 	
-	Feature files: 	exif.txt 
+	  - Feature files: 	exif.txt 
 					gps.txt
 					jpeg_carved.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **exiv2**    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
 	
-	Feature files:	exif.txt
+	  - Feature files:	exif.txt
 					gps.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **extx**    ( )<br />
 	
-	Feature files: extx.txt
+	  - Feature files: extx.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **facebook**  (Facebook HTML -disabled by default)<br />
 	
-	Feature files: facebook.txt
+	  - Feature files: facebook.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **find**     (Does keyword searching)<br />
 	
-	Feature files: 	find.txt
+	  - Feature files: 	find.txt
 
-	Test files: 
+	  - Test files: 
 
  - Scanner **gps**      (Detects XML from Garmin GPS devices)<br />
 	
-	Feature files: gps.txt
+	  - Feature files: gps.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **gzip**     (Detects and decompresses GZIP files and gzip stream)<br />
 	
-	Feature files: zip.txt
+	  - Feature files: zip.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **hashdb**  (Search for sector hashes/ make a sector hash database - disabled by default)<br />
 	
-	Feature files: identified_blocks.txt
+	  - Feature files: identified_blocks.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **hiberfile**    (Detects and decompresses Windows hibernation fragments)<br />
 	
-	Feature files:
+	  - Feature files:
 
-	Test files:
+	  - Test files:
 
  - Scanner **httpheader**  (Search for web server logs)<br />
 	
-	Feature files: httpheader.txt
+	  - Feature files: httpheader.txt
 
-	Test files:
+	  - Test files:
 
 
  - Scanner **httplog**  (Search for web server logs)<br />
 	
-	Feature files: httplog.txt
+	  - Feature files: httplog.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **json**     (Detects JavaScript Object Notation files)<br />
 	
-	Feature files: json.txt
+	  - Feature files: json.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **kml**      (Detects KML files)<br />
 	
-	Feature files:  gps.txt
+	  - Feature files:  gps.txt
 					kml.txt
 
-	Test files: kml_samples.E01
+	  - Test files: kml_samples.E01
 
  - Scanner **json**     (Detects JavaScript Object Notation files)<br />
 	
-	Feature files: json.txt
+	  - Feature files: json.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **lift**	 (Description Needed)<br />
 	
-Feature files: 	lift_tags.txt
+	  - Feature files: 	lift_tags.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **lightgrep**	 (Description Needed)<br />
 	
-Feature files: 
+	  - Feature files: 
 
-	Test files:
+	  - Test files:
 
 
  - Scanner **net**      (IP packet scanning and carving.)<br />
 	
-	Feature files: domain.txt
+	  - Feature files: domain.txt
 					ether.txt
 					ip.txt
 					packets.pcap
 					tcp.txt
 					
-	Test files: NTLM-wenchao.pcap
+	  - Test files: NTLM-wenchao.pcap
 					skipped-packets.bin
 	
  - Scanner **outlook**  (Decrypts Outlook Compressible Encryption - disabled by default.)<br />
 	
-	Feature files:	
+	  - Feature files:	
 	
-	Test files:
+	  - Test files:
 
  - Scanner **pdf**      (Extracts text from some kinds of PDF files.)<br />
 
-	Feature files:
+	  - Feature files:
 
-	Test files: pdf_fragment
+	  - Test files: pdf_fragment
 	
  - Scanner **rar**      (RAR files)<br />
 	
-	Feature files:	rar.txt
+	  - Feature files:	rar.txt
 
-	Test files:     rar_samples.tar
+	  - Test files:     rar_samples.tar
 
  - Scanner **sceadan**  ( - disabled by default)<br />
 
@@ -360,54 +360,54 @@ Feature files:
 
  - Scanner **sqlite**   (SQLite3 databases - only if they are contiguous.)<br />
 	
-	Feature files: sqlite.txt
+	  - Feature files: sqlite.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **vcard**    (Carves VCARD files.)<br />
 	
-	Feature files: vcard.txt
+	  - Feature files: vcard.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **windirs**  (Windows directory entries)<br />
 	
-	Feature files: windirs.txt
+	  - Feature files: windirs.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **winlnk**   (Windows LNK files)<br />
 	
-	Feature files: winlnk.txt
+	  - Feature files: winlnk.txt
 
-	Test files:    deployPkg.dll.lnk
+	  - Test files:    deployPkg.dll.lnk
 
  - Scanner **winpe**     (Description Needed)<br />
 	
-	Feature files: winpe.txt
+	  - Feature files: winpe.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **winprefetch**  (Extracts fields from Windows prefetch files and file fragments.)<br />
 	
-	Feature files: winprefetch.txt
+	  - Feature files: winprefetch.txt
 
-	Test files: mywinprefetch_cat
+	  - Test files: mywinprefetch_cat
 	
  - Scanner **wordlist**  (Builds word list for password cracking - disabled by default.)<br />
 
-	Feature files: wordlist.txt
+	  - Feature files: wordlist.txt
 
-	Test files:
+	  - Test files:
 
  - Scanner **xor**      (XOR obfuscation - disabled by default.)<br />
 
-	Feature files:
+	  - Feature files:
 
-	Test files:
+	  - Test files:
 
  - Scanner **zip**      (Detects and decompresses ZIP files and zlib streams.)<br />
 	
-	Feature files: zip.txt
+	  - Feature files: zip.txt
 
-	Test files:
+	  - Test files:
