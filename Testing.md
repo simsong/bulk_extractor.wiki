@@ -156,17 +156,12 @@ Note: The purpose of these test files still needs to be identified and associate
 ### Map each scanner to associated feature files and test files
 
 Note: This needs to be corrected and updated still.<br />
- - Scanner **accts**   (Looks for phone numbers, credit card numbers, etc.)<br />
+ - Scanner **accts**   (looks for phone numbers, credit card numbers, etc.)<br />
 	
-	  - Feature files: ccn.txt
-					ccn_track2.txt
-					domain.txt
-					pii.txt
-					telephone.txt
+	  - Feature files: ccn.txt ccn_track2.txt domain.txt pii.txt telephone.txt
 
-	  - Test files: credit_card_numbers.htm
-					ssn_test.txt		
-					test-acct.txt
+	  - Test files: credit_card_numbers.htm ssn_test.txt test-acct.txt
+
  - Scanner **ascii85** ( )<br />
 	
 	  - Feature files: 
@@ -174,24 +169,23 @@ Note: This needs to be corrected and updated still.<br />
 	  - Test files:
 
 
- - Scanner **aes**       (Detects in-memory AES keys from their key schedules.)<br />
+ - Scanner **aes**       (detects in-memory AES keys from their key schedules.)<br />
 	
 	  - Feature files:  aes_keys.txt
 
 	  - Test files:
 
- - Scanner **base16**  (Decodes hexadecimal test - disabled by default)<br />
+ - Scanner **base16**  (decodes hexadecimal test - disabled by default)<br />
 	
 	  - Feature files:	hex.txt
 
 	  - Test files:
 
- - Scanner **base64**  (Decodes BASE64 text)<br />
+ - Scanner **base64**  (decodes BASE64 text.)<br />
 	
 	  - Feature files: 
 
-	  - Test files: base64.eml
-					base64.emlx
+	  - Test files: base64.eml base64.emlx
 	
  - Scanner **bulk**     (Description Needed)<br />
 	
@@ -199,7 +193,7 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **elf**     (Detects and decodes ELF headers)<br />
+ - Scanner **elf**     (detects and decodes ELF headers.)<br />
 	
 	  - Feature files: elf.txt
 
@@ -207,32 +201,19 @@ Note: This needs to be corrected and updated still.<br />
 
  - Scanner **email**    (Description Needed)<br />
 	
-	  - Feature files: 	domain.txt
-					email.txt
-					ether.txt
-					rfc822.txt
-					url.txt
-					url_facebook-address
-					url_facebook-id
-					url_microsoft-live 
-					url_searches.txt
-					url_services.txt
+	  - Feature files: domain.txt email.txt ether.txt rfc822.txt url.txt url_facebook-address url_facebook-id url_microsoft-live url_searches.txt url_services.txt
 
-	  - Test files: nps-2010-emails.E01
-					test-urls.txt
+	  - Test files: nps-2010-emails.E01 test-urls.txt
 
- - Scanner **exif**    (Decodes EXIF headers in JPEGs using built-in decoder.)<br />
+ - Scanner **exif**    (decodes EXIF headers in JPEGs using built-in decoder.)<br />
 	
-	  - Feature files: 	exif.txt 
-					gps.txt
-					jpeg_carved.txt
+	  - Feature files: 	exif.txt gps.txt jpeg_carved.txt
 
 	  - Test files:
 
- - Scanner **exiv2**    (Decodes EXIF headers in JPEGs using libexiv2 - for regression testing)<br />
+ - Scanner **exiv2**    (decodes EXIF headers in JPEGs using libexiv2 - for regression testing.)<br />
 	
-	  - Feature files:	exif.txt
-					gps.txt
+	  - Feature files: exif.txt gps.txt
 
 	  - Test files:
 
@@ -242,69 +223,68 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **facebook**  (Facebook HTML -disabled by default)<br />
+ - Scanner **facebook**  (detects Facebook HTML -disabled by default)<br />
 	
 	  - Feature files: facebook.txt
 
 	  - Test files:
 
- - Scanner **find**     (Does keyword searching)<br />
+ - Scanner **find**     (searches on keywords.)<br />
 	
-	  - Feature files: 	find.txt
+	  - Feature files: find.txt
 
 	  - Test files: 
 
- - Scanner **gps**      (Detects XML from Garmin GPS devices)<br />
+ - Scanner **gps**      (detects XML from Garmin GPS devices.)<br />
 	
 	  - Feature files: gps.txt
 
 	  - Test files:
 
- - Scanner **gzip**     (Detects and decompresses GZIP files and gzip stream)<br />
+ - Scanner **gzip**     (detects and decompresses GZIP files and gzip stream.)<br />
 	
 	  - Feature files: zip.txt
 
 	  - Test files:
 
- - Scanner **hashdb**  (Search for sector hashes/ make a sector hash database - disabled by default)<br />
+ - Scanner **hashdb**  (searches for sector hashes/ make a sector hash database - disabled by default)<br />
 	
 	  - Feature files: identified_blocks.txt
 
 	  - Test files:
 
- - Scanner **hiberfile**    (Detects and decompresses Windows hibernation fragments)<br />
+ - Scanner **hiberfile**    (detects and decompresses Windows hibernation fragments.)<br />
 	
 	  - Feature files:
 
 	  - Test files:
 
- - Scanner **httpheader**  (Search for web server logs)<br />
+ - Scanner **httpheader**  (searches for web server logs.)<br />
 	
 	  - Feature files: httpheader.txt
 
 	  - Test files:
 
 
- - Scanner **httplog**  (Search for web server logs)<br />
+ - Scanner **httplog**  (searches for web server logs.)<br />
 	
 	  - Feature files: httplog.txt
 
 	  - Test files:
 
- - Scanner **json**     (Detects JavaScript Object Notation files)<br />
+ - Scanner **json**     (detects JavaScript Object Notation files.)<br />
 	
 	  - Feature files: json.txt
 
 	  - Test files:
 
- - Scanner **kml**      (Detects KML files)<br />
+ - Scanner **kml**      (detects KML files.)<br />
 	
-	  - Feature files:  gps.txt
-					kml.txt
+	  - Feature files:  gps.txt kml.txt
 
 	  - Test files: kml_samples.E01
 
- - Scanner **json**     (Detects JavaScript Object Notation files)<br />
+ - Scanner **json**     (detects JavaScript Object Notation files.)<br />
 	
 	  - Feature files: json.txt
 
@@ -312,7 +292,7 @@ Note: This needs to be corrected and updated still.<br />
 
  - Scanner **lift**	 (Description Needed)<br />
 	
-	  - Feature files: 	lift_tags.txt
+	  - Feature files: lift_tags.txt
 
 	  - Test files:
 
@@ -334,13 +314,13 @@ Note: This needs to be corrected and updated still.<br />
 	  - Test files: NTLM-wenchao.pcap
 					skipped-packets.bin
 	
- - Scanner **outlook**  (Decrypts Outlook Compressible Encryption - disabled by default.)<br />
+ - Scanner **outlook**  (decrypts Outlook Compressible Encryption - disabled by default.)<br />
 	
 	  - Feature files:	
 	
 	  - Test files:
 
- - Scanner **pdf**      (Extracts text from some kinds of PDF files.)<br />
+ - Scanner **pdf**      (extracts text from some kinds of PDF files.)<br />
 
 	  - Feature files:
 
@@ -364,7 +344,7 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **vcard**    (Carves VCARD files.)<br />
+ - Scanner **vcard**    (carves VCARD files.)<br />
 	
 	  - Feature files: vcard.txt
 
@@ -388,25 +368,25 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **winprefetch**  (Extracts fields from Windows prefetch files and file fragments.)<br />
+ - Scanner **winprefetch**  (extracts fields from Windows prefetch files and file fragments.)<br />
 	
 	  - Feature files: winprefetch.txt
 
 	  - Test files: mywinprefetch_cat
 	
- - Scanner **wordlist**  (Builds word list for password cracking - disabled by default.)<br />
+ - Scanner **wordlist**  (builds word list for password cracking - disabled by default.)<br />
 
 	  - Feature files: wordlist.txt
 
 	  - Test files:
 
- - Scanner **xor**      (XOR obfuscation - disabled by default.)<br />
+ - Scanner **xor**      (detects XOR obfuscation - disabled by default.)<br />
 
 	  - Feature files:
 
 	  - Test files:
 
- - Scanner **zip**      (Detects and decompresses ZIP files and zlib streams.)<br />
+ - Scanner **zip**      (detects and decompresses ZIP files and zlib streams.)<br />
 	
 	  - Feature files: zip.txt
 
