@@ -52,7 +52,8 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **zip**
 
 ### Features Files
-- **es_keys.txt** (aes)
+- **aes_keys.txt** (aes)
+- **alerts.txt**
 - **bulk.txt** (bulk)
 - **ccn.txt** (accts)
 - **ccn_track2.txt** (accts)
@@ -77,11 +78,13 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **lightgrep.txt** (lightgrep)
 - **packets.pcap** (net)
 - **pii.txt** (accts)
+- **pii_teamviewer.txt**
 - **pipe.txt** (pipe)
 - **rar.txt** (rar)
 - **rfc822.txt** (email)
 - **sceadan.txt** (sceadan)
 - **sqlite.txt** (sqlite)
+- **sqlite_carved.txt** (sqlite)
 - **tcp.txt** (net)
 - **telephone.txt** (accts)
 - **unrar_carved.txt** (rar)
@@ -103,18 +106,22 @@ The tests/Data directory contains test data files to verify the behavior of scan
 #### Other Files
 Scanners can also write out histogram files. Is there just a subset of scanners that do this?<br />
 The histogram files mentioned in the manual include:
-- ccn_histogram.txt
-- ccn_histogram_track2.txt
-- domain_histogram.txt
-- ether_histogram.txt
-- find_histogram.txt
-- ip_histogram.txt
-- lightgrep_histogram.txt
-- tcp_histogram.txt
-- telephone_histogram.txt
-- wordlist_histogram.txt
+
+ - ccn_histogram.txt
+ - ccn_histogram_track2.txt
+ - domain_histogram.txt
+ - email_domain_histogram.txt
+ - email_histogram.txt
+ - ether_histogram.txt
+ - find_histogram.txt
+ - ip_histogram.txt
+ - lightgrep_histogram.txt
+ - tcp_histogram.txt
+ - telephone_histogram.txt
+ - url_histogram.txt
+ - wordlist_histogram.txt
 <br />
-report.xml<br />
+ - report.xml
 
 ### Regression Test Files
 
