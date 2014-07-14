@@ -17,27 +17,22 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **aes**
 - **base16** 	 (Disabled by default)
 - **base64**
-- **bulk**
 - **elf**
 - **email**
 - **exif**
 - **exvi2**
-- **extx**
 - **facebook** 	 (Disabled by default)
 - **find**
 - **gps**
 - **gzip**
 - **hashdb** 	 (Disabled by default)
 - **hiberfile**
-- **httpheaders**
 - **httplogs**
 - **json**
 - **kml**
-- **lift**
-- **lightgrep**
+- **lightgrep** 
 - **net**
 - **outlook** 	 (Disabled by default)
-- **pipe**
 - **pdf**
 - **rar**
 - **sceadan** 	 (Disabled by default)
@@ -50,6 +45,15 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **wordlist** 	 (Disabled by default)
 - **xor** 	 (Disabled by default)
 - **zip**
+
+#### Experimental Scanners
+The following scanners are experimental and/or not in current use.
+
+- **bulk** (basis of sceadan scanner, but has been deprecated and is out of use)
+- **extx** (aborted attempt to find ext2/ext3/ext4 directory entries)
+- **httpheaders** (current implementation causes hangs and possibly crashes)
+- **lift** (bulk analysis tool prior to sceadan; deprecated and out of use)
+- **pipe** (not in use)
 
 ### Features Files
 - **aes_keys.txt** (aes)
