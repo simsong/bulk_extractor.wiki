@@ -121,6 +121,7 @@ The histogram files mentioned in the manual include:
  - url_histogram.txt
  - wordlist_histogram.txt
 <br />
+ - report.sqlite
  - report.xml
 
 ### Regression Test Files
