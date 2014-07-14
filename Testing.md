@@ -13,14 +13,12 @@ The tests/Data directory contains test data files to verify the behavior of scan
 
 ### Bulk_Extractor 1.5 Scanners
 - **accts**
-- **ascii85**
 - **aes**
 - **base16** 	 (Disabled by default)
 - **base64**
 - **elf**
 - **email**
 - **exif**
-- **exvi2**
 - **facebook** 	 (Disabled by default)
 - **find**
 - **gps**
@@ -30,7 +28,6 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **httplogs**
 - **json**
 - **kml**
-- **lightgrep** 
 - **net**
 - **outlook** 	 (Disabled by default)
 - **pdf**
@@ -46,11 +43,19 @@ The tests/Data directory contains test data files to verify the behavior of scan
 - **xor** 	 (Disabled by default)
 - **zip**
 
+#### Scanners Not Compiled By Default
+To use the lightgrep scanner, you must execute the configure script with --enable-lightgrep 
+Then you execute make and will build bulk_extractor with the lightgrep scanner included. 
+
+- **lightgrep**  
+
 #### Experimental Scanners
 The following scanners are experimental and/or not in current use.
 
+- **ascii85**
 - **bulk** (basis of sceadan scanner, but has been deprecated and is out of use)
 - **extx** (aborted attempt to find ext2/ext3/ext4 directory entries)
+- **exvi2** (replaced by our exif scanner; had crashed; is deprecated at present)
 - **httpheaders** (current implementation causes hangs and possibly crashes)
 - **lift** (bulk analysis tool prior to sceadan; deprecated and out of use)
 - **pipe** (not in use)
@@ -221,12 +226,6 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:
 
- - Scanner **exiv2**    (decodes EXIF headers in JPEGs using libexiv2 - for regression testing.)<br />
-	
-	  - Feature files: exif.txt gps.txt
-
-	  - Test files:
-
  - Scanner **facebook**  (detects Facebook HTML -disabled by default.)<br />
 	
 	  - Feature files: facebook.txt
@@ -385,6 +384,9 @@ Note: This needs to be corrected and updated still.<br />
  - Scanner **extx**    (attempts to find ext2/ext3/ext4 directory entires but not in use )<br />
 	  - Feature files: extx.txt
 
+ - Scanner **exiv2**    (decodes EXIF headers in JPEGs using libexiv2 - for regression testing.)<br />
+	  - Feature files: exif.txt gps.txt
+
  - Scanner **httpheader**  (searches for web server logs - hangs and might crash)<br />
 	  - Feature files: httpheader.txt
 
@@ -394,4 +396,3 @@ Note: This needs to be corrected and updated still.<br />
 
  - Scanner **pipe**	 (is not in use)<br />
 	  - Feature files: pipe.txt
-
