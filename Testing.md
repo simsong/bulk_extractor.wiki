@@ -183,13 +183,6 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files: credit_card_numbers.htm ssn_test.txt test-acct.txt
 
- - Scanner **ascii85** ( )<br />
-	
-	  - Feature files: 
-
-	  - Test files:
-
-
  - Scanner **aes**       (detects in-memory AES keys from their key schedules.)<br />
 	
 	  - Feature files:  aes_keys.txt
@@ -375,11 +368,11 @@ Note: This needs to be corrected and updated still.<br />
 	  - Test files:
 
 #### Experimental Scanners
- - Scanner **bulk**     (replaced by sceadan)<br />
-	
-	  - Feature files: bulk.txt
+ - Scanner **ascii85** ( )<br />
+	  - Feature files: 
 
-	  - Test files:
+ - Scanner **bulk**     (replaced by sceadan)<br />
+	  - Feature files: bulk.txt
 
  - Scanner **extx**    (attempts to find ext2/ext3/ext4 directory entires but not in use )<br />
 	  - Feature files: extx.txt
@@ -391,7 +384,6 @@ Note: This needs to be corrected and updated still.<br />
 	  - Feature files: httpheader.txt
 
  - Scanner **lift**	 (analyzes bulk data - prior to Sceadan and is deprecated)<br />
-	
 	  - Feature files: lift_tags.txt
 
  - Scanner **pipe**	 (is not in use)<br />
