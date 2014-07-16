@@ -388,3 +388,10 @@ Note: This needs to be corrected and updated still.<br />
 
  - Scanner **pipe**	 (is not in use)<br />
 	  - Feature files: pipe.txt
+
+
+##Troubleshooting
+If you are including other libraries in bulk_extractor such as hashdb [https://github.com/simsong/hashdb] then you need to follow a similar process to download, configure, make and install the shared library files. After you have done this once on a system, when you build a new version of bulk_extractor, then it will find the old shared libraries and try to include them. Building bulk_extractor with an old incompatible shared library will likely cause the binary to fail to execute at run-time. For example, in the case of hashdb, if there is an old version of its shared library file(s) in /usr/local/lib, then you might see this error:
+
+    bulk_extractor: error while loading shared libraries: libhashdb.so.0: cannot open shared object file: No such     file or directory
+    bash: bulk_extractor:: command not found...
