@@ -205,4 +205,7 @@ Cross-compile '''bulk_extractor''' and build the Windows installer:
  make
 Done.  Please install the generated bulk_extractor windows installer .exe file onto your Windows system.
 
+=== Troubleshooting ===
+If you are including other libraries in bulk_extractor such as hashdb <https://github.com/simsong/hashdb>, then you need to follow a similar process to download, configure, make and install the shared library files. After you have done this once on a system, when you build a new version of bulk_extractor, then it will find the old shared libraries and try to include them. Building bulk_extractor with an old incompatible shared library will likely cause the binary to fail to execute at run-time.
+
 __NOTOC__
