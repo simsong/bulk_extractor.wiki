@@ -78,7 +78,7 @@ To install in your local space without sudo, please type:
 Install the build environment:
  sudo yum update
  sudo yum groupinstall development tools
- sudo yum install flex zlib-devel
+ sudo yum install flex zlib-devel expat-dev
  sudo yum install libxml2-devel openssl-devel tre-devel
 
 '''bulk_extractor''' requires Boost v1.53 or newer.  CentOS 6.5 does not currently have a package for Boost v1.53+,
