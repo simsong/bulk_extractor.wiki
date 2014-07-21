@@ -74,7 +74,7 @@ To install in your local space without sudo, please type:
  make
  make install
 
-==== CentOS Users ====
+==== CentOS / RHEL Users ====
 Install the build environment:
  sudo yum update
  sudo yum groupinstall development tools
@@ -90,7 +90,8 @@ Install Boost:
  mkdir $HOME/local/src
  cd $HOME/local/src
  wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.bz2
- tar xvzf boost_1_55_0.tar.bz2
+ bunzip2 boost_1_55_0.tar.bz2
+ tar xvf boost_1_55_0.tar
  cd boost_1_55_0
  ./bootstrap.sh --prefix=$HOME/local
  ./b2 link=static install
