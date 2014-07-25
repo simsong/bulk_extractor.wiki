@@ -81,8 +81,12 @@ Install the build environment:
  sudo yum install flex zlib-devel expat-dev
  sudo yum install libxml2-devel openssl-devel tre-devel
 
-'''bulk_extractor''' requires Boost v1.53 or newer.  CentOS / RHEL 6.5 does not currently have a package for Boost v1.53+,
-so please build the latest Boost manually. To sufficiently install Boost, <tt>bzip2-devel</tt> is required.
+'''bulk_extractor''' requires Boost v1.53 or newer.  
+Centos /RHEL 7 includes the Boost v1.53 package.
+ sudo yum install boost-dev
+
+CentOS / RHEL 6.5 does not currently have a package for Boost v1.53+, so please build the latest Boost manually. To sufficiently install Boost, <tt>bzip2-devel</tt> is required.
+
 Install <tt>bzip2-devel</tt>:
  sudo yum install bzip2-devel
 Install Boost:
@@ -95,6 +99,15 @@ Install Boost:
  cd boost_1_55_0
  ./bootstrap.sh --prefix=$HOME/local
  ./b2 link=static install
+
+If you want to run bulk_extractor on images in E01 (EWF) format, you must install libewf.  
+
+Installing <tt>libewf</tt>:
+  https://code.google.com/p/libewf/wiki/Building#Using_RedHat_package_tools_%28RPM%29
+
+If you want to run bulk_extractor on images in AFF format, you must install afflib.  
+
+Installing <tt>afflib</tt>:
 
 To build and install a released version of '''bulk_extractor''':
 download and unzip the latest .tar.gz bulk_extractor distribution tarball available
