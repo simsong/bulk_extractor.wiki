@@ -87,7 +87,7 @@ Centos /RHEL 7 includes the Boost v1.53 package.
 
 CentOS / RHEL 6.5 does not currently have a package for Boost v1.53+, so please build the latest Boost manually. To sufficiently install Boost, <tt>bzip2-devel</tt> is required.
 
-Install <tt>bzip2-devel</tt>:
+Install <tt>bzip2-devel</tt> on CentOS / RHEL 6.5 or earlier:
  sudo yum install bzip2-devel
 Install Boost:
  mkdir $HOME/local
