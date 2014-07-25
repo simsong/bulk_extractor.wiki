@@ -104,7 +104,9 @@ If you want to run bulk_extractor on images in E01 (EWF) format, you must instal
 
 Installing <tt>libewf</tt>:
   This page is very helpful:
-[https://code.google.com/p/libewf/wiki/Building#Using_RedHat_package_tools_%28RPM%29]
+
+[https://code.google.com/p/libewf/wiki/Building#Using_RedHat_package_tools_%28RPM%29 
+Using RedHat package tools (RPM)]
 
 If you want to run bulk_extractor on images in AFF format, you must install afflib.  
 
