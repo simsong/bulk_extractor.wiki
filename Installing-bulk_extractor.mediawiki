@@ -81,7 +81,7 @@ Install the build environment:
  sudo yum install flex zlib-devel expat-dev
  sudo yum install libxml2-devel openssl-devel tre-devel
 
-'''bulk_extractor''' requires Boost v1.53 or newer.  CentOS 6.5 does not currently have a package for Boost v1.53+,
+'''bulk_extractor''' requires Boost v1.53 or newer.  CentOS / RHEL 6.5 does not currently have a package for Boost v1.53+,
 so please build the latest Boost manually. To sufficiently install Boost, <tt>bzip2-devel</tt> is required.
 Install <tt>bzip2-devel</tt>:
  sudo yum install bzip2-devel
@@ -134,7 +134,7 @@ This page is helpful: https://code.google.com/p/libewf/wiki/Building
 === Developers ===
 The '''bulk_extractor''' source code is available on GitHub.
 First, please install the git source code management system,, for example, 
-in CentOS, Fedora and RHEL use yum:
+in CentOS, RHEL, and Fedora use yum:
  sudo yum install git
 
 Download '''bulk_extractor''' and its submodules, then run <tt>bootstrap.sh</tt>:
