@@ -103,7 +103,7 @@ Install Boost:
 If you want to run bulk_extractor on images in E01 (EWF) format, you must install libewf.  
 
 Installing <tt>libewf</tt>:
-  This page is very helpful:
+The following page on code.google.com tries to example how to install libewf on CentOS /RHEL, but the instructions are not up to date or accurate:
 
 [https://code.google.com/p/libewf/wiki/Building#Using_RedHat_package_tools_%28RPM%29 
 Using RedHat package tools (RPM)]
@@ -111,6 +111,7 @@ Using RedHat package tools (RPM)]
 If you want to run bulk_extractor on images in AFF format, you must install afflib.  
 
 Installing <tt>afflib</tt>:
+A procedure for buildig with AFF suport needs to be added here.
 
 To build and install a released version of '''bulk_extractor''':
 download and unzip the latest .tar.gz bulk_extractor distribution tarball available
