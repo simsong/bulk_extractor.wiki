@@ -2,7 +2,7 @@
 
 '''bulk_extractor''' can be used on Windows, Linux, and Macintosh OS X platforms.
 
-This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. For building a Windows binary, a Linux system must be used; see Cross-compiling for Windows.
+This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. For buihttps://github.com/simsong/bulk_extractor/wiki/Installing-bulk_extractor/_historylding a Windows binary, a Linux system must be used; see Cross-compiling for Windows.
 
 For additional information on '''bulk_extractor'''  see
 Forensics Wiki Entry: [http://www.forensicswiki.org/wiki/Bulk_extractor]
@@ -78,7 +78,7 @@ To install in your local space without sudo, please type:
 Install the build environment:
  sudo yum update
  sudo yum groupinstall development tools
- sudo yum install flex zlib-devel expat-dev
+ sudo yum install flex zlib-devel expat-devel
  sudo yum install libxml2-devel openssl-devel tre-devel
 
 '''bulk_extractor''' requires Boost v1.53 or newer.  
@@ -111,7 +111,7 @@ Using RedHat package tools (RPM)]
 If you want to run bulk_extractor on images in AFF format, you must install afflib.  
 
 Installing <tt>afflib</tt>:
-A procedure for buildig with AFF suport needs to be added here.
+A procedure for building with AFF suport could be added here.
 
 To build and install a released version of '''bulk_extractor''':
 download and unzip the latest .tar.gz bulk_extractor distribution tarball available
