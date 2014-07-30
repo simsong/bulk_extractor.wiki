@@ -110,13 +110,16 @@ First go to the code.google.com website for libewf:
 In your browser, click the link Downloads, and find the latest download and copy the link. Use wget to download the tar.gz to your server or workstation, for example:
 
     wget https://53efc0a7187d0baa489ee347026b8278fe4020f6.googledrive.com/host/0B3fBvzttpiiSMTdoaVExWWNsRjg/libewf-20140608.tar.gz
-
     gunzip libewf-20140608.tar.gz
+
+Then follow the instructions to build from source code:    
+
+    https://code.google.com/p/libewf/wiki/Building#Using_GNU_Compiler_Collection_%28GCC%29
     tar -xvf libewf-20140608.tar
     cd libewf-20140608
     ./configure
     make
-    To install in /usr/local/lib:
+To install in /usr/local/lib:
     sudo make install 
 
 This will put the library and tools in /usr/local, if you want to change this to e.g. /usr add --prefix=/usr when running ./configure. 
