@@ -15,14 +15,12 @@ Note: Temporarily turn off your virus checker if it refuses to download and/or i
 === Linux and OS X Users ===
 Install the build environment, then download, and follow the steps to build and install the latest version of '''bulk_extractor''' using a command line interface. 
 
-Before compiling bulk_extractor for your platform, you may need to install packages on your system which bulk_extractor requires to compile cleanly. See instructions below for installing packages on specific Linux or OS systems. Some general notes follow:
-
-The TRE or libgnurx regular expression library (libgnurx-static) is required.  TRE is
-preferred because experiments indicate that it is about 10X faster.
-
-To read E01 files, you must install the LIBEWF package for your system (see below).
-
-To read AFF files, you must install the AFFLIB package for your system (see below).
+Before compiling bulk_extractor for your platform, you may need to install packages on your system which bulk_extractor requires to compile cleanly. See instructions below for installing packages specific for your system. One of the following two packages is required:
+* TRE or else the libgnurx regular expression library (libgnurx-static) is required.  TRE is preferred because experiments indicate that it is about 10X faster.
+The following packages are optional but are recommended to allow specific capabilities:
+* Install LIBEWF to read E01 files.
+* Install AFFLIB to read AFF files.  Note that the AFF format is being deprecated.
+* Install SQLITE to be able to report into a SQL database.
 
 If you want to build '''bulk_extractor''' from the current development tree, then also read the section Developers below.
 
@@ -44,14 +42,8 @@ installing development-tools:
   libtool
   openssl-devel
 
-If you want to read EWF (E01) files, please install the following package:
-    sudo yum install libewf-devel
-
-If you want to read AFF files, please install the following package:
-    sudo yum install afflib-devel
-
-Note: To read AFFLIB, openssl-devel and afflib-devel must be installed. Please
-note, however, that AFF is in the process of being deprecated.
+Please install optional packages, as desired:
+  sudo yum install libewf-devel afflib-devel sqlite-devel
 
 If the Bulk Extractor Viewer (BEViewer) is required, also install a Java JDK Version 6
 or newer.
