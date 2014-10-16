@@ -14,8 +14,9 @@ Note: Temporarily turn off your virus checker if it refuses to download and/or i
 
 === Linux and OS X Users ===
 
-====Downloading the Latest Version===
-# Download the latest '''bulk_extractor''' Linux .tar.gz file from [http://digitalcorpora.org/downloads/bulk_extractor here].
+====Downloading the Latest Release====
+# Download the latest '''bulk_extractor''' .tar.gz file from [http://digitalcorpora.org/downloads/bulk_extractor here].
+# Follow the instructions below to build '''bulk_extractor'''. 
 
 ====Building Bulk_Extractor from Source Code====
 Install the build environment, then download, and follow the steps to build and install the latest version of '''bulk_extractor''' using a command line interface. 
@@ -24,10 +25,10 @@ Before compiling bulk_extractor for your platform, you may need to install packa
 * TRE or else the libgnurx regular expression library (libgnurx-static) is required.  TRE is preferred because experiments indicate that it is about 10X faster.
 The following packages are optional but are recommended to allow specific capabilities:
 * Install LIBEWF to read E01 files.
-* Install AFFLIB to read AFF files.  Note that the AFF format is being deprecated.
-* Install SQLITE to be able to report into a SQL database.
+* Install AFFLIB to read AFF files.  Note that the AFF format is becoming deprecated.
+* Install SQLITE to be able to output report data into a SQL database.
 
-If you want to build '''bulk_extractor''' from the current development tree, then also read the section Developers below.
+If you want to build '''bulk_extractor''' from the current development tree, then also read the Developers section  below.
 
 ==== Fedora Linux Users ====
 First, please install the build environment with the following commands:
@@ -49,6 +50,11 @@ installing development-tools:
 
 Please install optional packages, as desired:
   sudo yum install libewf-devel afflib-devel sqlite-devel
+
+It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
+
+
+    https://github.com/simsong/hashdb
 
 If the Bulk Extractor Viewer (BEViewer) is required, also install a Java JDK Version 6
 or newer.
