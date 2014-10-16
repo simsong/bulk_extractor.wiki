@@ -51,28 +51,27 @@ installing development-tools:
 Please install optional packages, as desired:
   sudo yum install libewf-devel afflib-devel sqlite-devel
 
-It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
-
-
-    https://github.com/simsong/hashdb
-
 If the Bulk Extractor Viewer (BEViewer) is required, also install a Java JDK Version 6
 or newer.
 
 Next, to download, build and install a '''bulk_extractor''' release version:
 download and unzip the latest .tar.gz bulk_extractor distribution tarball available
 [http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example, type:
- wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.0.tar.gz
- tar -xvf bulk_extractor-1.5.0.tar.gz
+   wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.5.tar.gz
+   gunzip bulk_extractor-1.5.5.tar.gz
+   tar -xvf bulk_extractor-1.5.5.tar.gz
 
-To install globally using sudo, please type:
- cd bulk_extractor-1.5.0
+It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
+    https://github.com/simsong/hashdb
+
+To install '''bulk_extractor''' globally using sudo, please follow these steps:
+ cd bulk_extractor-1.5.5
  ./configure
  make
  sudo make install
 
-To install in your local space without sudo, please type:
- cd bulk_extractor-1.5.0
+To install in your local space without using sudo, please follow these steps:
+ cd bulk_extractor-1.5.5
  ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
  make install
