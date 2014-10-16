@@ -13,6 +13,11 @@ Forensics Wiki Entry: [http://www.forensicswiki.org/wiki/Bulk_extractor]
 Note: Temporarily turn off your virus checker if it refuses to download and/or install '''bulk_extractor'''.
 
 === Linux and OS X Users ===
+
+====Downloading the Latest Version===
+# Download the latest '''bulk_extractor''' Linux .tar.gz file from [http://digitalcorpora.org/downloads/bulk_extractor here].
+
+====Building Bulk_Extractor from Source Code====
 Install the build environment, then download, and follow the steps to build and install the latest version of '''bulk_extractor''' using a command line interface. 
 
 Before compiling bulk_extractor for your platform, you may need to install packages on your system which bulk_extractor requires to compile cleanly. See instructions below for installing packages specific for your system. One of the following two packages is required:
