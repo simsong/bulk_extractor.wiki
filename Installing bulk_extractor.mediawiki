@@ -2,7 +2,7 @@
 
 '''bulk_extractor''' can be used on Windows, Linux, and Macintosh OS X platforms.
 
-This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. For buihttps://github.com/simsong/bulk_extractor/wiki/Installing-bulk_extractor/_historylding a Windows binary, a Linux system must be used; see Cross-compiling for Windows.
+This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. To build a Windows binary, a Linux system must be used; see Cross-compiling for Windows.
 
 For additional information on '''bulk_extractor'''  see
 Forensics Wiki Entry: [http://www.forensicswiki.org/wiki/Bulk_extractor]
@@ -30,7 +30,7 @@ The following packages are optional but are recommended to allow specific capabi
 
 If you want to build '''bulk_extractor''' from the current development tree, then also read the Developers section  below.
 
-==== Fedora Linux Users ====
+===== Fedora Linux =====
 First, please install the build environment with the following commands:
  sudo yum update
  sudo yum groupinstall development-tools
@@ -54,51 +54,7 @@ Please install optional packages, as desired:
 If the Bulk Extractor Viewer (BEViewer) is required, also install a Java JDK Version 6
 or newer.
 
-Next, to download, build and install a '''bulk_extractor''' release version:
-download and unzip the latest .tar.gz bulk_extractor distribution tarball available
-[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example:
-   wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.5.tar.gz
-   gunzip bulk_extractor-1.5.5.tar.gz
-   tar -xvf bulk_extractor-1.5.5.tar.gz
-
-   It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
-   Therefore, you need to download and build hashdb or it won't be in  '''bulk_extractor'''the binary.
-   
-   Please download and unzip the latest .tar.gz hashdb distribution tarball available here. For example:
-   cd bulk_extractor-1.5.5
-   wget http://digitalcorpora.org/downloads/hashdb/hashdb-1.0.0.tar.gz
-   gunzip hashdb-1.0.0.tar.gz
-   tar -xvf hashdb-1.0.0.tar.gz
-   cd ..
-
-To install '''bulk_extractor''' globally using sudo, please follow these steps:
-   cd bulk_extractor-1.5.5
-  ./configure
-  
-   Build hashdb next:
-   cd hashdb-1.0.0
-   ./configure
-   make
-   sudo make install
-  
-   Now make and install  '''bulk_extractor''' 
-   cd ..
-   make
-   sudo make install
-
-Or to build and install in your local space without sudo, please follow these instructions instead:
-
- cd hashdb-1.0.0
- ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
- make
- make install
-
- cd bulk_extractor-1.5.5
- ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
- make
- make install
-
-==== CentOS / RHEL Users ====
+===== CentOS / RHEL Users =====
 Install the build environment:
  sudo yum update
  sudo yum groupinstall development tools
@@ -184,7 +140,7 @@ To install in your local space without sudo, please type:
  make
  make install
 
-==== Debian and Ubuntu Users ====
+==== Debian and Ubuntu ====
 On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
 
   $ sudo apt-get -y install gcc g++ flex libewf-dev 
@@ -201,6 +157,52 @@ At present, libewf is too old to provide the support needed to process E01 files
 However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type:     
   ./configure && make && sudo make install
 This page is helpful: https://code.google.com/p/libewf/wiki/Building
+
+==== How to Builder Bulk_Extractor ====
+Next, to download, build and install a '''bulk_extractor''' release version:
+download and unzip the latest .tar.gz bulk_extractor distribution tarball available
+[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example:
+   wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.5.tar.gz
+   gunzip bulk_extractor-1.5.5.tar.gz
+   tar -xvf bulk_extractor-1.5.5.tar.gz
+
+   It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
+   Therefore, you need to download and build hashdb or it won't be in  '''bulk_extractor'''the binary.
+   
+   Please download and unzip the latest .tar.gz hashdb distribution tarball available here. For example:
+   cd bulk_extractor-1.5.5
+   wget http://digitalcorpora.org/downloads/hashdb/hashdb-1.0.0.tar.gz
+   gunzip hashdb-1.0.0.tar.gz
+   tar -xvf hashdb-1.0.0.tar.gz
+   cd ..
+
+To install '''bulk_extractor''' globally using sudo, please follow these steps:
+   cd bulk_extractor-1.5.5
+  ./configure
+  
+   Build hashdb next:
+   cd hashdb-1.0.0
+   ./configure
+   make
+   sudo make install
+  
+   Now make and install  '''bulk_extractor''' 
+   cd ..
+   make
+   sudo make install
+
+Or to build and install in your local space without sudo, please follow these instructions instead:
+
+ cd hashdb-1.0.0
+ ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ make
+ make install
+
+ cd bulk_extractor-1.5.5
+ ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ make
+ make install
+
 
 === Developers ===
 The '''bulk_extractor''' source code is available on GitHub.
