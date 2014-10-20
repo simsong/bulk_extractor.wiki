@@ -23,7 +23,7 @@ Install the build environment, then download, and follow the steps to build and 
 
 Before compiling bulk_extractor for your platform, you may need to install packages on your system which bulk_extractor requires to compile cleanly. See instructions below for installing packages specific for your system. One of the following two packages is required:
 * TRE or else the libgnurx regular expression library (libgnurx-static) is required.  TRE is preferred because experiments indicate that it is about 10X faster.
-The following packages are optional but are recommended to allow specific capabilities:
+The following packages are optional but are needed to provide specific capabilities:
 * Install LIBEWF to read E01 files.
 * Install AFFLIB to read AFF files.  Note that the AFF format is becoming deprecated.
 * Install SQLITE to be able to output report data into a SQL database.
@@ -121,24 +121,18 @@ On Linux make sure libewf.so is in the library cache, normally it suffices to ru
 
 Installing <tt>afflib</tt>:
 
-A procedure for building with AFF suport could be added here.
+We have decided that AFF support is deprecated so we're no longer trying to provide instructions for building afflib and using it with bulk_extractor. 
 
-To build and install a released version of '''bulk_extractor''':
-download and unzip the latest .tar.gz bulk_extractor distribution tarball available
-[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example type:
- wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.0.tar.gz
- tar -xvf bulk_extractor-1.5.0.tar.gz
+Configuring bulk_extractor with boost:
 
-To install globally using sudo, please type:
- cd bulk_extractor-1.5.0
+In the instructions for building '''bulk_extractor''' below, you are instructed to run ./configure before building hashdb and bulk_extractor. 
+
+If you had to install a local version of the boost library for CentOS, then you will have to indicate to configure where to find the boost library. To install globally use this this option:
+
  ./configure --with-boost=$HOME/local
- make
- sudo make install
-To install in your local space without sudo, please type:
- cd bulk_extractor-1.5.0
+
+To install in your local space without sudo, use these options:
  ./configure --with-boost=$HOME/local --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
- make
- make install
 
 ===== Debian and Ubuntu =====
 On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
