@@ -61,16 +61,33 @@ download and unzip the latest .tar.gz bulk_extractor distribution tarball availa
    gunzip bulk_extractor-1.5.5.tar.gz
    tar -xvf bulk_extractor-1.5.5.tar.gz
 
-It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
-    https://github.com/simsong/hashdb
-
 To install '''bulk_extractor''' globally using sudo, please follow these steps:
  cd bulk_extractor-1.5.5
  ./configure
- make
- sudo make install
+  
+   Build hashdb next
+   Note: Because it is now intended that the hashdb scanner be included in '''bulk_extractor''';
+        you need to do the following or hashdb won't be in the '''bulk_extractor''' binary you compile.
+   Please download and unzip the latest .tar.gz hashdb distribution tarball available here. For example type:
+   wget http://digitalcorpora.org/downloads/hashdb/hashdb-1.0.0.tar.gz
+   gunzip hashdb-1.0.0.tar.gz
+   tar -xvf hashdb-1.0.0.tar.gz
+   make
+   sudo make install
+   cd hashdb-1.0.0
+   ./configure
+   make
+   sudo make install
 
 To install in your local space without using sudo, please follow these steps:
+
+Or to build and install in your local space without sudo, please follow these instructions instead:
+
+ cd hashdb-1.0.0
+ ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ make
+ make install
+
  cd bulk_extractor-1.5.5
  ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
