@@ -159,7 +159,7 @@ However, for OS X, libewf-devel is not available in ports.  Therefore, please do
 This page is helpful: https://code.google.com/p/libewf/wiki/Building
 
 ==== How to Build Bulk_Extractor From Source ====
-After you prepare your build environment, download, build and install a '''bulk_extractor''' release version using the following command-line instructions:
+After you prepare your build environment, download, build and install a '''bulk_extractor''' release version using the following command-line instructions.
 
 Download and unzip the latest .tar.gz bulk_extractor distribution tarball available
 [http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example:
