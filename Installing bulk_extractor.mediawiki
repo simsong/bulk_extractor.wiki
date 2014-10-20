@@ -170,7 +170,7 @@ Download and unzip the latest .tar.gz bulk_extractor distribution tarball availa
    It is now intended that the hashdb scanner also be included in '''bulk_extractor'''.
    Therefore, you need to download and build hashdb or it won't be included in the  '''bulk_extractor'''the binary.
    
-   Please download and unzip the latest .tar.gz hashdb distribution tarball available here. For example:
+   Download the latest .tar.gz hashdb distribution tarball available [http://digitalcorpora.org/downloads/bulk_extractor/ hashdb]. For example:
    cd bulk_extractor-1.5.5
    wget http://digitalcorpora.org/downloads/hashdb/hashdb-1.0.0.tar.gz
    gunzip hashdb-1.0.0.tar.gz
@@ -186,7 +186,7 @@ To install '''bulk_extractor''' globally using sudo, please follow these steps:
    make
    sudo make install
   
-   Now make and install  '''bulk_extractor''' 
+   Now make and install  '''bulk_extractor''' with hashdb included:
    In the bulk_extractor directory
    make
    sudo make install
