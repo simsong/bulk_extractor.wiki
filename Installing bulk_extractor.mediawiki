@@ -18,7 +18,7 @@ Note: Temporarily turn off your virus checker if it refuses to download and/or i
 # Download the latest '''bulk_extractor''' .tar.gz file from [http://digitalcorpora.org/downloads/bulk_extractor here].
 # Follow the instructions below to build '''bulk_extractor'''. 
 
-====Building Bulk_Extractor from Source Code====
+==== Preparing the Build Environment for Linux or Unix ====
 Install the build environment, then download, and follow the steps to build and install the latest version of '''bulk_extractor''' using a command line interface. 
 
 Before compiling bulk_extractor for your platform, you may need to install packages on your system which bulk_extractor requires to compile cleanly. See instructions below for installing packages specific for your system. One of the following two packages is required:
@@ -140,12 +140,12 @@ To install in your local space without sudo, please type:
  make
  make install
 
-==== Debian and Ubuntu ====
+===== Debian and Ubuntu =====
 On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
 
   $ sudo apt-get -y install gcc g++ flex libewf-dev 
 
-==== Mac OS X Users ====
+===== Mac OS X Users =====
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
  sudo port install flex autoconf automake pkgconfig
 
@@ -158,51 +158,50 @@ However, for OS X, libewf-devel is not available in ports.  Therefore, please do
   ./configure && make && sudo make install
 This page is helpful: https://code.google.com/p/libewf/wiki/Building
 
-==== How to Builder Bulk_Extractor ====
-Next, to download, build and install a '''bulk_extractor''' release version:
-download and unzip the latest .tar.gz bulk_extractor distribution tarball available
+==== How to Builder Bulk_Extractor From Source ====
+After you prepare your build environment, download, build and install a '''bulk_extractor''' release version using the following command-line instructions:
+
+Download and unzip the latest .tar.gz bulk_extractor distribution tarball available
 [http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example:
    wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.5.tar.gz
    gunzip bulk_extractor-1.5.5.tar.gz
    tar -xvf bulk_extractor-1.5.5.tar.gz
 
-   It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
-   Therefore, you need to download and build hashdb or it won't be in  '''bulk_extractor'''the binary.
+   It is now intended that the hashdb scanner also be included in '''bulk_extractor'''.
+   Therefore, you need to download and build hashdb or it won't be included in the  '''bulk_extractor'''the binary.
    
    Please download and unzip the latest .tar.gz hashdb distribution tarball available here. For example:
    cd bulk_extractor-1.5.5
    wget http://digitalcorpora.org/downloads/hashdb/hashdb-1.0.0.tar.gz
    gunzip hashdb-1.0.0.tar.gz
    tar -xvf hashdb-1.0.0.tar.gz
-   cd ..
 
 To install '''bulk_extractor''' globally using sudo, please follow these steps:
-   cd bulk_extractor-1.5.5
+   In the bulk_extractor directory:
   ./configure
   
-   Build hashdb next:
-   cd hashdb-1.0.0
+   Build hashdb next
+   In the hashdb directory:
    ./configure
    make
    sudo make install
   
    Now make and install  '''bulk_extractor''' 
-   cd ..
+   In the bulk_extractor directory
    make
    sudo make install
 
-Or to build and install in your local space without sudo, please follow these instructions instead:
+To build and install in your local space without sudo, please follow these instructions instead:
 
- cd hashdb-1.0.0
+ In the hashdb directory:
  ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
  make install
 
- cd bulk_extractor-1.5.5
+ In the bulk_extractor directory:
  ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
  make
  make install
-
 
 === Developers ===
 The '''bulk_extractor''' source code is available on GitHub.
@@ -218,7 +217,9 @@ Download '''bulk_extractor''' and its submodules, then run <tt>bootstrap.sh</tt>
 The bootstrap script builds the configure.ac file. Then you run ./configure to create the makefile.
  ./configure
 
-Finally you compile with make and install the binary.
+To include hashdb, follow the build instructions on the hashdb github page: https://github.com/simsong/hashdb/wiki/Download
+
+Finally you compile bulk_extractor and install the binary.
  make && make install
 
 (Note: To install globally in a system directory, you can use sudo make install.)
@@ -275,8 +276,12 @@ If you have previously run <tt>configure</tt> for a native build, please clean u
 Install MinGW and the libraries required for cross-compilation.  This will take some time and will require the root password:
  cd src_win
  ./CONFIGURE_F20.bash
-Cross-compile '''bulk_extractor''' and build the Windows installer:
+
+To include hashdb, follow the build instructions on the hashdb github page: https://github.com/simsong/hashdb/wiki/Download
+
+Finally, cross-compile '''bulk_extractor''' to build the Windows installer:
  make
-Done.  Please install the generated bulk_extractor windows installer .exe file onto your Windows system.
+
+Please install the generated bulk_extractor windows installer .exe file onto your Windows system.
 
 __NOTOC__
