@@ -56,30 +56,35 @@ or newer.
 
 Next, to download, build and install a '''bulk_extractor''' release version:
 download and unzip the latest .tar.gz bulk_extractor distribution tarball available
-[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example, type:
+[http://digitalcorpora.org/downloads/bulk_extractor/ here].  For example:
    wget http://digitalcorpora.org/downloads/bulk_extractor/bulk_extractor-1.5.5.tar.gz
    gunzip bulk_extractor-1.5.5.tar.gz
    tar -xvf bulk_extractor-1.5.5.tar.gz
 
-To install '''bulk_extractor''' globally using sudo, please follow these steps:
- cd bulk_extractor-1.5.5
- ./configure
-  
-   Build hashdb next
-   Note: Because it is now intended that the hashdb scanner be included in '''bulk_extractor''';
-        you need to do the following or hashdb won't be in the '''bulk_extractor''' binary you compile.
-   Please download and unzip the latest .tar.gz hashdb distribution tarball available here. For example type:
+   It is now intended that the hashdb scanner be included in '''bulk_extractor'''.
+   Therefore, you need to download and build hashdb or it won't be in  '''bulk_extractor'''the binary.
+   
+   Please download and unzip the latest .tar.gz hashdb distribution tarball available here. For example:
+   cd bulk_extractor-1.5.5
    wget http://digitalcorpora.org/downloads/hashdb/hashdb-1.0.0.tar.gz
    gunzip hashdb-1.0.0.tar.gz
    tar -xvf hashdb-1.0.0.tar.gz
-   make
-   sudo make install
+   cd ..
+
+To install '''bulk_extractor''' globally using sudo, please follow these steps:
+   cd bulk_extractor-1.5.5
+  ./configure
+  
+   Build hashdb next:
    cd hashdb-1.0.0
    ./configure
    make
    sudo make install
-
-To install in your local space without using sudo, please follow these steps:
+  
+   Now make and install  '''bulk_extractor''' 
+   cd ..
+   make
+   sudo make install
 
 Or to build and install in your local space without sudo, please follow these instructions instead:
 
