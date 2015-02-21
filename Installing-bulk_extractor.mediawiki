@@ -35,7 +35,7 @@ First, please install the build environment with the following commands:
  sudo yum update
  sudo yum groupinstall development-tools
  sudo yum install flex zlib-devel
- sudo yum install libxml2-devel openssl-devel tre-devel boost-devel
+ sudo yum install libxml2-devel openssl-devel tre-devel
  sudo yum install gcc-c++
 
 Note: the following specific packages may be loaded instead of
@@ -61,55 +61,14 @@ Install the build environment:
  sudo yum install flex zlib-devel expat-devel
  sudo yum install libxml2-devel openssl-devel tre-devel
 
-'''bulk_extractor''' requires Boost v1.53 or newer.  
-Centos /RHEL 7 includes the Boost v1.53 package.
- sudo yum install boost-dev
-
-CentOS / RHEL 6.5 does not currently have a package for Boost v1.53+, so please build the latest Boost manually. To sufficiently install Boost, <tt>bzip2-devel</tt> is required.
-
-Install <tt>bzip2-devel</tt> on CentOS / RHEL 6.5 or earlier:
- sudo yum install bzip2-devel
-Install Boost:
- mkdir $HOME/local
- mkdir $HOME/local/src
- cd $HOME/local/src
- wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.bz2
- bunzip2 boost_1_55_0.tar.bz2
- tar xvf boost_1_55_0.tar
- cd boost_1_55_0
- ./bootstrap.sh --prefix=$HOME/local
- ./b2 link=static install
-
-If you want to run bulk_extractor on images in E01 (EWF) format, you must install libewf.  
-
-Installing <tt>libewf</tt>:
-First go to the code.google.com website for libewf:
-
-    https://code.google.com/p/libewf/
-
-In your browser, click the link Downloads, and find the latest download and copy the link. 
-
-For example, the link for libewf-20140608.tar.gz was:
-
-https://53efc0a7187d0baa489ee347026b8278fe4020f6.googledrive.com/host/0B3fBvzttpiiSMTdoaVExWWNsRjg/libewf-20140608.tar.gz
-
-Use wget to download the tar.gz to your server or workstation, for example:
-
-   wget https://53efc0a7187d0baa489ee347026b8278fe4020f6.googledrive.com/host/0B3fBvzttpiiSMTdoaVExWWNsRjg/libewf-20140608.tar.gz
-   gunzip libewf-20140608.tar.gz
-
-Then follow the instructions to build from source code:    
-https://code.google.com/p/libewf/wiki/Building#Using_GNU_Compiler_Collection_%28GCC%29
-We copy them here for your convenience:
-
-    tar -xvf libewf-20140608.tar
-    cd libewf-20140608
-    ./configure
-    make
-To install in /usr/local/lib:
-    sudo make install 
-
-This will put the library and tools in /usr/local, if you want to change this to e.g. /usr add --prefix=/usr when running ./configure. 
+If you want to run bulk_extractor on images in E01 (EWF) format, you must install libewf.  Please download, build, and install libewf as described at https://github.com/libyal/libewf/wiki/Building.
+Basically, you will download libewf from [https://googledrive.com/host/0B3fBvzttpiiSMTdoaVExWWNsRjg/ here],
+extract it:
+ tar xfv libewf-experimental-<version>.tar.gz
+move to directory <tt>libewf-<version><tt>, then build and install it:
+ ./configure
+ make
+ sudo make install
 
 This will put the library and tools in /usr/local, if you want to change this to e.g. /usr add --prefix=/usr when running ./configure.
 
@@ -123,16 +82,12 @@ Installing <tt>afflib</tt>:
 
 We have decided that AFF support is deprecated so we're no longer trying to provide instructions for building afflib and using it with bulk_extractor. 
 
-Configuring bulk_extractor with boost:
+Configuring bulk_extractor:
 
 In the instructions for building '''bulk_extractor''' below, you are instructed to run ./configure before building hashdb and bulk_extractor. 
 
-If you had to install a local version of the boost library for CentOS, then you will have to indicate to configure where to find the boost library. To install globally use this this option:
-
- ./configure --with-boost=$HOME/local
-
 To install in your local space without sudo, use these options:
- ./configure --with-boost=$HOME/local --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
+ ./configure --prefix=$HOME/local/ --exec-prefix=$HOME/local CPPFLAGS=-I$HOME/local/include/ LDFLAGS=-L$HOME/local/lib
 
 ===== Debian and Ubuntu =====
 On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
@@ -164,9 +119,9 @@ Download and unzip the latest .tar.gz bulk_extractor distribution tarball availa
 It is now intended that the hashdb scanner also be included in '''bulk_extractor'''.
 However, you need to build hashdb first for it to be included in the '''bulk_extractor''' binary. Download the latest .tar.gz hashdb distribution tarball available [http://digitalcorpora.org/downloads/hashdb here]. For example:
    cd bulk_extractor-1.5.5
-   wget http://digitalcorpora.org/downloads/hashdb/hashdb-1.0.0.tar.gz
-   gunzip hashdb-1.0.0.tar.gz
-   tar -xvf hashdb-1.0.0.tar.gz
+   wget http://digitalcorpora.org/downloads/hashdb/hashdb-x.x.x.tar.gz
+   gunzip hashdb-x.x.x.tar.gz
+   tar -xvf hashdb-x.x.x.tar.gz
 
 To install '''bulk_extractor''' globally using sudo, please follow these steps:
    In the bulk_extractor directory:
@@ -209,7 +164,7 @@ Download '''bulk_extractor''' and its submodules, then run <tt>bootstrap.sh</tt>
 The bootstrap script builds the configure.ac file. Then you run ./configure to create the makefile.
  ./configure
 
-To include hashdb, follow the build instructions on the hashdb github page: https://github.com/simsong/hashdb/wiki/Download
+To include hashdb, follow the build instructions on the hashdb github page: https://github.com/simsong/hashdb/wiki/Installing-hashdb
 
 Finally you compile bulk_extractor and install the binary.
  make && make install
