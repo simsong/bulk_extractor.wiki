@@ -104,9 +104,7 @@ available for OS X, but you try to install these ports anyhow (as they will be u
  sudo port install libewf openssl tre
 
 At present, libewf is too old to provide the support needed to process E01 files.
-However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type:     
-  ./configure && make && sudo make install
-This page is helpful: https://github.com/libyal/libewf/wiki/Building
+However, for OS X, libewf-devel is not available in ports.  Therefore, please download and install libewf as described for CentOS / RHEL Users, above.
 
 ==== How to Build Bulk_Extractor From Source ====
 After you prepare your build environment, download, build and install a '''bulk_extractor''' release version using the following command-line instructions.
