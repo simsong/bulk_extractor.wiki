@@ -62,10 +62,11 @@ Install the build environment:
  sudo yum install libxml2-devel openssl-devel tre-devel
 
 If you want to run bulk_extractor on images in E01 (EWF) format, you must install libewf.  Please download, build, and install libewf as described at https://github.com/libyal/libewf/wiki/Building.
-Basically, you will download libewf from [https://googledrive.com/host/0B3fBvzttpiiSMTdoaVExWWNsRjg/ here],
-extract it:
+Basically, you will download libewf from [https://googledrive.com/host/0B3fBvzttpiiSMTdoaVExWWNsRjg/ here], then extract it:
  tar xfv libewf-experimental-<version>.tar.gz
-move to directory <tt>libewf-<version><tt>, then build and install it:
+then move to the new directory:
+ cd libewf-<version>
+then build and install it:
  ./configure
  make
  sudo make install
@@ -78,7 +79,7 @@ On Linux make sure libewf.so is in the library cache, normally it suffices to ru
 
     sudo ldconfig
 
-Installing <tt>afflib</tt>:
+Installing <tt>afflib</tt>
 
 We have decided that AFF support is deprecated so we're no longer trying to provide instructions for building afflib and using it with bulk_extractor. 
 
@@ -105,7 +106,7 @@ available for OS X, but you try to install these ports anyhow (as they will be u
 At present, libewf is too old to provide the support needed to process E01 files.
 However, for OS X, libewf-devel is not available in ports.  Therefore, please download libewf source, then type:     
   ./configure && make && sudo make install
-This page is helpful: https://code.google.com/p/libewf/wiki/Building
+This page is helpful: https://github.com/libyal/libewf/wiki/Building
 
 ==== How to Build Bulk_Extractor From Source ====
 After you prepare your build environment, download, build and install a '''bulk_extractor''' release version using the following command-line instructions.
