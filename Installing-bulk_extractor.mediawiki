@@ -79,6 +79,9 @@ On Linux make sure libewf.so is in the library cache, normally it suffices to ru
 
     sudo ldconfig
 
+Or update your LD_LIBRARY_PATH shell variable to /usr/local/lib or wherever you installed libewf, for example
+    export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+
 Installing <tt>afflib</tt>
 
 We have decided that AFF support is deprecated so we're no longer trying to provide instructions for building afflib and using it with bulk_extractor. 
