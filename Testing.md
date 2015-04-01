@@ -102,6 +102,7 @@ The following scanners are experimental and/or not in current use.
 - **windirs.txt** (windirs)
 - **winlnk.txt** (winlnk)
 - **winpe.txt** (winpe)
+- **winpe_carved.txt** (winpe)
 - **winprefetch.txt** (winprefetch)
 - **wordlist.txt** (wordlist)
 - **zip.txt** (zip)
@@ -338,7 +339,7 @@ Note: This needs to be corrected and updated still.<br />
 
 	  - Test files:    deployPkg.dll.lnk
 
- - Scanner **winpe**     (Description Needed)<br />
+ - Scanner **winpe**     (Extracts information about Windows Portable Executable files.)<br />
 	
 	  - Feature files: winpe.txt
 
