@@ -2,7 +2,7 @@
 
 '''bulk_extractor''' can be used on Windows, Linux, and Macintosh OS X platforms.
 
-This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. To build a Windows binary, a Linux system must be used; see Cross-compiling for Windows <a href="#cross-compiling-for-windows">below</a>.
+This page contains instructions for downloading, building and installing bulk_extractor on Linux and OS X, and for downloading and installing the bulk_extractor binary on Windows. If you would like to build your own Windows binary, a Linux system must be used; see Cross-compiling for Windows <a href="#cross-compiling-for-windows"> below</a>.
 
 For additional information on '''bulk_extractor'''  see
 Forensics Wiki Entry: [http://www.forensicswiki.org/wiki/Bulk_extractor]
