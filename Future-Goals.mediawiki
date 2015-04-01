@@ -3,7 +3,7 @@ Proposed future functionality includes:
 * Add more scanners.
 * Allow access to Windows raw-devices, e.g. physicaldrive0.
 
-For further information, please see file ROADMAP.txt included with the .tar.gz distribution.
+For further information, please see Release Notes under https://github.com/simsong/bulk_extractor/tree/master/doc/announce
 
 == BEViewer ==
 Proposed future functionality includes:
