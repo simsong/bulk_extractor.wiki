@@ -104,7 +104,7 @@ The install process for Mac users is similar to that for Fedora users.  We recom
 
 The following might be helpful, but development code might be required. The -devel ports might not be
 available for OS X, but you try to install these ports anyhow (as they will be updated eventually):
- sudo port install libewf openssl tre
+ sudo port install libewf openssl tre libxml2
 
 At present, libewf is too old to provide the support needed to process E01 files.
 However, for OS X, libewf-devel is not available in ports.  Therefore, please download and install libewf as described for CentOS / RHEL Users, above.
