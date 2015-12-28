@@ -96,7 +96,7 @@ To install in your local space without sudo, use these options:
 ===== Debian and Ubuntu =====
 On Debian (wheezy) and Ubuntu 12.04, this was sufficient:
 
-  $ sudo apt-get -y install gcc g++ flex libewf-dev 
+  $ sudo apt-get -y install gcc g++ flex libewf-dev libssl-dev
 
 ===== Mac OS X Users =====
 The install process for Mac users is similar to that for Fedora users.  We recommend using MacPorts:
