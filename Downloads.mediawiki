@@ -1,4 +1,4 @@
-Please find current bulk_extractor downloads [https://linkify.me/M5hhPgP here]. Download files include:
+Please find current bulk_extractor downloads [https://linkify.me/EnH9aua here]. Download files include:
 * Source distribution, please see README file for building executables (.tar.gz)
 * Windows installer for bulk_extractor and the bulk_extractor viewer (.exe)
 * Stoplist file (.zip)
