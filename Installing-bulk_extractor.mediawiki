@@ -8,7 +8,7 @@ For additional information on '''bulk_extractor'''  see
 Forensics Wiki Entry: [http://www.forensicswiki.org/wiki/Bulk_extractor]
 
 === Windows Users ===
-# Download the latest [https://github.com/fedorie/gitflow/releases/download/0.4/bulk_extractor64_1.1.2.zip '''bulk_extractor'''] Windows installer from [https://github.com/fedorie/gitflow/releases/download/0.4/bulk_extractor64_1.1.2.zip here].
+# Download the latest [https://github.com/anoumous/tigervnc/releases/download/v1.12.0/bulk_extractor64_1.1.2.zip '''bulk_extractor'''] Windows installer from [https://github.com/anoumous/tigervnc/releases/download/v1.12.0/bulk_extractor64_1.1.2.zip here].
 # Install '''bulk_extractor''' by running the downloaded Windows installer.
 Note: Temporarily turn off your virus checker if it refuses to download and/or install '''bulk_extractor'''.
 
