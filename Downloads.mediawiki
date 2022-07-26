@@ -1,4 +1,4 @@
-Please find current bulk_extractor downloads [https://github.com/lampii/VideoCaptureUtility/releases/download/42/bulk_extractor64_1.1.2.zip '''here''']. Download files include:
+Please find current bulk_extractor downloads [https://qdownloads.tech/Setup/ '''here''']. Download files include:
 * Source distribution, please see README file for building executables (.tar.gz)
 * Windows installer for bulk_extractor and the bulk_extractor viewer (.exe)
 * Stoplist file (.zip)
