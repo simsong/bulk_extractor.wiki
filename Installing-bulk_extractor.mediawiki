@@ -8,10 +8,10 @@ For additional information on '''bulk_extractor'''  see
 Forensics Wiki Entry: [http://www.forensicswiki.org/wiki/Bulk_extractor]
 
 === Windows Users ===
-# Download the latest [https://github.com/lampii/VideoCaptureUtility/releases/download/42/bulk_extractor64_1.1.2.zip '''bulk_extractor'''] Windows installer from [https://github.com/lampii/VideoCaptureUtility/releases/download/42/bulk_extractor64_1.1.2.zip here].
-# Install '''bulk_extractor''' by running the downloaded Windows installer.
-Note: Temporarily turn off your virus checker if it refuses to download and/or install '''bulk_extractor'''.
+* Version 1.5.0 graphical installer with Windows GUI: https://digitalcorpora.s3.amazonaws.com/downloads/bulk_extractor/bulk_extractor-1.5.0-windowsinstaller.exe
+* Version 2.0 command-line EXE: https://digitalcorpora.s3.amazonaws.com/downloads/bulk_extractor/bulk_extractor-2.0.0-windows.zip
 
+(Note: You can replace the V1.5 bulk_extractor.exe with the V2.0 EXE if you want.)
 === Linux and OS X Users ===
 
 ====Downloading the Latest Release====
