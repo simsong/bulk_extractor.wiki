@@ -9,6 +9,8 @@ release.
 * [https://github.com/simsong/bulk_extractor/blob/main/INSTALL Installation instructions]
 * [https://github.com/simsong/bulk_extractor/blob/main/doc/latex_manuals/BECurrentGuide.tex User manual source]
 * [https://github.com/simsong/bulk_extractor/blob/main/doc/programmer_manual/BEProgrammersManual.tex Programmer manual source]
+* [https://simsong.github.io/bulk_extractor/BECurrentGuide.pdf User manual PDF]
+* [https://simsong.github.io/bulk_extractor/BEProgrammersManual.pdf Programmer manual PDF]
 * [https://github.com/simsong/bulk_extractor/blob/main/doc/RELEASE_NOTES.md Release notes]
 
 For the documentation published from the current main branch, see
