@@ -1,13 +1,14 @@
-**bulk_extractor** documentation is available [here](http://digitalcorpora.org/downloads/bulk_extractor).
-Documentation includes:
+# Current documentation
 
-Bulk Extractor 1.4 manuals:
-* [Programmer's Manual](http://digitalcorpora.org/downloads/bulk_extractor/BEProgrammersManual.pdf)
-* [User's Manual](http://digitalcorpora.org/downloads/bulk_extractor/BEUsersManual.pdf)
-* [Worked Examples](http://digitalcorpora.org/downloads/bulk_extractor/BEWorkedExamplesStandalone.pdf)
+Current bulk_extractor documentation is maintained and released with the
+source tree:
 
-Articles:
-* [Digital Media Triage with Bulk Data Analysis and bulk_extractor, Computers and Security 32: 56-72 (2013) ](http://digitalcorpora.org/downloads/bulk_extractor/doc/bulk_extractor.pdf)
+* [Project overview and quick build](https://github.com/simsong/bulk_extractor/blob/main/README.md)
+* [Installation instructions](https://github.com/simsong/bulk_extractor/blob/main/INSTALL)
+* [User manual source](https://github.com/simsong/bulk_extractor/blob/main/doc/latex_manuals/BECurrentGuide.tex)
+* [Programmer manual source](https://github.com/simsong/bulk_extractor/blob/main/doc/programmer_manual/BEProgrammersManual.tex)
+* [Release notes](https://github.com/simsong/bulk_extractor/blob/main/doc/RELEASE_NOTES.md)
 
-Tutorials:
-* [DFRWS 2012 bulk_extractor tutorial](http://simson.net/ref/2012/2012-08-08%20bulk_extractor%20Tutorial.pdf)
+Generated manuals from the current `main` branch are published at
+https://simsong.github.io/bulk_extractor/. The version 1.4 manuals previously
+linked from this page remain historical references, not current guidance.

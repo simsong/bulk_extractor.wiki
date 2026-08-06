@@ -1,5 +1,9 @@
-== How to request more FAQ topics ==
-Please contribute or recommend FAQ topics to the bulk_extractor Users Group: [[http://groups.google.com/group/bulk_extractor-users]].
-== Reporting bugs ==[[https://github.com/simsong/bulk_extractor/blob/master/doc/reporting_errors.md]]
-== How to contribute ==
-bulk_extractor is an open-source project.  Please contribute ideas, scanners, etc. to the bulk_extractor Users Group.
+== Support and contribution ==
+
+Use the source-controlled
+[https://github.com/simsong/bulk_extractor/blob/main/doc/reporting_errors.md bug-reporting guide]
+for a reproducible problem. Search existing issues first; use GitHub
+Discussions for support and early design questions.
+
+The [https://github.com/simsong/bulk_extractor/blob/main/CONTRIBUTING.md contribution guide]
+describes the current development and test workflow.

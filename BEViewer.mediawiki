@@ -1,10 +1,9 @@
-'''Bulk Extractor Viewer''' ('''BEViewer''') is a User Interface for browsing features that have been extracted via the [[Home|bulk_extractor]] feature extraction tool.
-'''BEViewer''' supports browsing multiple images and bookmarking and exporting features.
-'''BEViewer''' also provides a User Interface for launching [[Home|bulk_extractor]] scans.
+== BEViewer historical documentation ==
 
-== Downloads ==
-'''BEViewer''' is packaged with '''[[Home|bulk_extractor]]'''.
-Please see the [[Downloads]] page for downloading and running '''bulk_extractor''' and '''BEViewer'''.
-== Contacts ==
-* Developer: bdallen@nps.edu.
-* Bulk Extractor Users Group: [[http://groups.google.com/group/bulk_extractor-users]].
+BEViewer was a version 1 user interface. It is not bundled, built, tested, or
+supported by bulk_extractor 2.2. The historical workflow and requirements for
+a future replacement are retained in the source-controlled
+[https://github.com/simsong/bulk_extractor/blob/main/doc/latex_manuals/BECurrentGuide.tex user manual source].
+
+For current command-line use, start with the
+[https://github.com/simsong/bulk_extractor/blob/main/README.md project README].
